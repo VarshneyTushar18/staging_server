@@ -1111,7 +1111,11 @@
 }
 
 .HeroSection {
-    background: linear-gradient(135deg, #071f3d 0%, #0b2e58 45%, #0e3a6e 100%);
+    background-color: #000;
+    background-image: url("/images/business-consulting-landingpage.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     padding: 28px 0 56px;
     color: #fff;
     position: relative;
@@ -1121,25 +1125,10 @@
 .HeroSection::before {
     content: "";
     position: absolute;
-    top: -80px;
-    right: -60px;
-    width: 320px;
-    height: 320px;
-    border-radius: 50%;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    inset: 0;
+    background: rgba(0, 0, 0, 0.78);
     pointer-events: none;
-}
-
-.HeroSection::after {
-    content: "";
-    position: absolute;
-    bottom: -120px;
-    left: -80px;
-    width: 280px;
-    height: 280px;
-    border-radius: 50%;
-    border: 1px solid rgba(255, 255, 255, 0.06);
-    pointer-events: none;
+    z-index: 0;
 }
 
 .HeroGrid {

@@ -11,6 +11,7 @@ import BusinessConsultingIndustryExpertise from "./BusinessConsultingIndustryExp
 import BusinessConsultingLevers from "./BusinessConsultingLevers";
 import BusinessConsultingStats from "./BusinessConsultingStats";
 import BusinessConsultingHero from "./BusinessConsultingHero";
+import BusinessConsultingAuditCta from "./BusinessConsultingAuditCta";
 import ScrollToConsultationButton from "./BusinessConsultingScrollToForm";
 
 export const metadata = {
@@ -118,6 +119,8 @@ export default function BusinessConsultingServices() {
 
       <BusinessConsultingIndustryExpertise />
 
+      <BusinessConsultingAuditCta />
+
       <BusinessConsultingCertifications />
 
       <BusinessConsultingDeliveryProcess />
@@ -163,21 +166,7 @@ export default function BusinessConsultingServices() {
 
       <BusinessConsultingFaq faqs={faqs} />
 
-      <section className={Style.AuditCta} aria-label="Get a free audit and proposal">
-        <div className="container">
-          <div className={Style.AuditCtaInner}>
-            <div className={Style.AuditCtaContent}>
-              <h2>Get a free audit & proposal for your business</h2>
-              <p>
-                One conversation with a senior consultant. A clear view of where to start.
-              </p>
-            </div>
-            <ScrollToConsultationButton className={Style.AuditCtaBtn}>
-              Talk to a Consultant
-            </ScrollToConsultationButton>
-          </div>
-        </div>
-      </section>
+      <BusinessConsultingAuditCta />
     </>
   );
 }
