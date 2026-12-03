@@ -2066,28 +2066,168 @@
 }
 
 @media (max-width: 767px) {
+    .IndustrySection {
+        padding: 44px 0 40px;
+    }
+
     .IndustryTitle {
         font-size: 26px;
+        padding: 0 4px;
+    }
+
+    .IndustryLead {
+        font-size: 15px;
+        color: #475569;
+        margin-bottom: 22px;
+        padding: 0 4px;
     }
 
     .IndustryGrid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 18px;
     }
 
-    .IndustryBannerHeadline {
-        font-size: 20px;
+    .IndustryCard {
+        min-height: 0;
+        padding: 14px 12px 12px;
+        border-radius: 10px;
+        border-width: 2px;
+    }
+
+    .IndustryCard:hover {
+        transform: none;
+    }
+
+    .IndustrySelectedBadge {
+        top: 8px;
+        right: 8px;
+        font-size: 8px;
+        padding: 2px 6px;
+    }
+
+    .IndustryCardIcon {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+
+    .IndustryCardTitle {
+        font-size: 14px;
+        margin-bottom: 4px;
+        padding-right: 56px;
+        word-break: break-word;
+    }
+
+    .IndustryCardTags {
+        font-size: 10px;
+        line-height: 1.4;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .IndustryDetail {
+        border-radius: 12px;
     }
 
     .IndustryDetailBanner {
-        padding: 18px 16px;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 16px 14px;
+    }
+
+    .IndustryBannerIcon {
+        font-size: 26px;
+        margin-top: 2px;
+    }
+
+    .IndustryBannerLabel {
+        font-size: 10px;
+        margin-bottom: 4px;
+    }
+
+    .IndustryBannerHeadline {
+        font-size: 18px;
+        line-height: 1.35;
     }
 
     .IndustryDetailMain {
-        padding: 20px 16px;
+        padding: 18px 14px 20px;
+    }
+
+    .IndustryDetailIntro {
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+
+    .IndustryDetailListTitle {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .IndustryDetailList {
+        gap: 10px;
+    }
+
+    .IndustryDetailList li {
+        font-size: 13px;
+        gap: 8px;
     }
 
     .IndustryDetailAside {
-        padding: 20px 16px 22px;
+        padding: 18px 14px 20px;
+    }
+
+    .IndustryAsideTitle:not(:first-child) {
+        margin-top: 18px;
+    }
+
+    .IndustryKpiPill {
+        font-size: 11px;
+        padding: 5px 10px;
+    }
+
+    .IndustryFeaturedHighlight {
+        font-size: 28px;
+    }
+
+    .IndustryFeaturedRest {
+        font-size: 13px;
+    }
+
+    .IndustryCta {
+        margin-top: 16px;
+    }
+
+    .IndustryCta span {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 400px) {
+    .IndustryGrid {
+        gap: 8px;
+    }
+
+    .IndustryCard {
+        padding: 12px 10px 10px;
+    }
+
+    .IndustryCardTitle {
+        font-size: 13px;
+        padding-right: 0;
+    }
+
+    .IndustrySelectedBadge {
+        position: static;
+        display: inline-block;
+        margin-bottom: 6px;
+        align-self: flex-start;
+    }
+
+    .IndustryBannerHeadline {
+        font-size: 16px;
     }
 }
 
@@ -2492,7 +2632,7 @@
 }
 
 .CertSection {
-    background-color: #fff;
+    background-color: #edf1f6;
     padding: 56px 0 52px;
 }
 
@@ -2562,9 +2702,9 @@
     align-items: flex-start;
     gap: 14px;
     padding: 18px 16px;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #dbe3ee;
     border-radius: 10px;
-    background: #f3f4f6;
+    background: #fff;
     min-height: 100%;
     transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
@@ -2635,10 +2775,17 @@
     .CertHeader {
         flex-direction: column;
         align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 24px;
     }
 
     .CertTitle {
         font-size: 26px;
+    }
+
+    .CertLead {
+        font-size: 15px;
+        color: #475569;
     }
 
     .CertHeaderAction {
@@ -2646,36 +2793,36 @@
     }
 
     .CertGrid {
-        display: flex;
-        gap: 14px;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        -webkit-overflow-scrolling: touch;
-        padding-bottom: 6px;
-        margin: 0 -12px;
-        padding-left: 12px;
-        padding-right: 12px;
-        scrollbar-width: thin;
-        scrollbar-color: #c80720 #e8edf3;
-    }
-
-    .CertGrid::-webkit-scrollbar {
-        height: 4px;
-    }
-
-    .CertGrid::-webkit-scrollbar-track {
-        background: #e8edf3;
-        border-radius: 4px;
-    }
-
-    .CertGrid::-webkit-scrollbar-thumb {
-        background: linear-gradient(90deg, #c80720, #e85a6b);
-        border-radius: 4px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        overflow: visible;
+        margin: 0;
+        padding: 0;
+        scroll-snap-type: none;
     }
 
     .CertCard {
-        flex: 0 0 min(88%, 320px);
-        scroll-snap-align: start;
+        flex: none;
+        width: 100%;
+        min-height: 0;
+        padding: 16px 14px;
+        gap: 12px;
+        box-shadow: 0 1px 2px rgba(11, 46, 88, 0.04);
+    }
+
+    .CertCardMedia {
+        width: 64px;
+        height: 64px;
+    }
+
+    .CertCardTitle {
+        font-size: 15px;
+    }
+
+    .CertCardDesc {
+        font-size: 13px;
+        color: #475569;
     }
 }
 
