@@ -1,0 +1,2737 @@
+.DeliverySection {
+    background-color: #fff;
+    padding: 56px 0 48px;
+    scroll-margin-top: 96px;
+}
+
+.DeliveryHeader {
+    max-width: 760px;
+    margin: 0 auto 36px;
+    text-align: center;
+}
+
+.DeliveryLabel {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.DeliveryTitle {
+    color: #0b2e58;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+.DeliveryLead {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.DeliveryTimelineWrap {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.DeliveryTimelineLineTrack {
+    display: none;
+}
+
+.DeliveryTimelineLineBg,
+.DeliveryTimelineLineProgress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 2px;
+    border-radius: 2px;
+}
+
+.DeliveryTimelineLineBg {
+    width: 100%;
+    background: #cbd5e1;
+}
+
+.DeliveryTimelineLineProgress {
+    background: #c80720;
+    transition: width 0.55s ease;
+}
+
+.DeliveryTimelineVerticalTrack {
+    display: none;
+}
+
+.DeliveryTimelineVerticalBg,
+.DeliveryTimelineVerticalProgress {
+    position: absolute;
+    left: 0;
+    width: 3px;
+    border-radius: 3px;
+}
+
+.DeliveryTimelineVerticalBg {
+    top: 0;
+    bottom: 0;
+    background: #cbd5e1;
+}
+
+.DeliveryTimelineVerticalProgress {
+    top: 0;
+    background: linear-gradient(180deg, #c80720 0%, #e85a6b 100%);
+    transition: height 0.65s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 0 8px rgba(200, 7, 32, 0.35);
+}
+
+.DeliveryTimeline {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+}
+
+.DeliveryStage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    text-align: inherit;
+    width: 100%;
+}
+
+.DeliveryStage:focus-visible {
+    outline: 2px solid #c80720;
+    outline-offset: 4px;
+    border-radius: 10px;
+}
+
+.DeliveryStageActive .DeliveryCircle {
+    transform: scale(1.1);
+    box-shadow: 0 4px 14px rgba(200, 7, 32, 0.35);
+}
+
+.DeliveryStageActive .DeliveryCircleSuccess {
+    box-shadow: 0 4px 14px rgba(45, 90, 63, 0.35);
+}
+
+.DeliveryCircle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 14px;
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+    transition: transform 0.45s ease, background-color 0.45s ease, box-shadow 0.45s ease;
+}
+
+.DeliveryCircleDefault {
+    background-color: #0b2e58;
+}
+
+.DeliveryCircleHighlight {
+    background-color: #c80720;
+}
+
+.DeliveryCircleSuccess {
+    background-color: #2d5a3f;
+}
+
+.DeliveryCard {
+    width: 100%;
+    border-radius: 10px;
+    padding: 16px 14px;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.45s ease, border-color 0.45s ease, transform 0.45s ease;
+}
+
+.DeliveryStageActive .DeliveryCard {
+    transform: translateY(-2px);
+}
+
+.DeliveryCardDefault {
+    background-color: #f4f7fa;
+    border: 1px solid transparent;
+}
+
+.DeliveryCardHighlight {
+    background-color: #fff8f6;
+    border: 1px solid #e8a0a8;
+}
+
+.DeliveryCardSuccess {
+    background-color: #eaf5ed;
+    border: 1px solid #9bc4a8;
+}
+
+.DeliveryTiming {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #0b2e58;
+    background: #e8f0fa;
+    border-radius: 999px;
+    padding: 4px 10px;
+    margin-bottom: 10px;
+}
+
+.DeliveryCardTitle {
+    color: #0b2e58;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 8px;
+}
+
+.DeliveryCardBody {
+    font-size: 12px;
+    line-height: 1.55;
+    color: #64748b;
+    margin-bottom: 12px;
+    flex: 1;
+}
+
+.DeliveryCardOutput {
+    font-size: 12px;
+    line-height: 1.45;
+    color: #475569;
+    margin: 0;
+}
+
+.DeliveryCardOutput strong {
+    color: #0b2e58;
+}
+
+.DeliveryGovernance {
+    background-color: #0b2e58;
+    border-radius: 10px;
+    padding: 14px 8px;
+    color: #fff;
+}
+
+.DeliveryGovernanceKicker {
+    text-align: center;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #c0d1e6;
+    margin: 0 0 12px;
+    padding: 0 12px;
+}
+
+.DeliveryGovernanceGrid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.DeliveryGovernancePointer {
+    flex: 1 1 0;
+    min-width: 150px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    background: transparent;
+    border: none;
+    border-left: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 0;
+}
+
+.DeliveryGovernancePointer:first-child {
+    border-left: none;
+}
+
+.DeliveryGovernanceIcon {
+    font-size: 18px;
+    flex-shrink: 0;
+    color: #fff;
+    opacity: 0.95;
+}
+
+.DeliveryGovernancePointerText {
+    font-size: 13px;
+    line-height: 1.4;
+    color: #fff;
+    font-weight: 500;
+}
+
+@media (min-width: 1200px) {
+    .DeliveryTimelineLineTrack {
+        display: block;
+        position: absolute;
+        top: 22px;
+        left: 8%;
+        right: 8%;
+        height: 2px;
+        z-index: 0;
+    }
+}
+
+@media (max-width: 1199px) {
+    .DeliveryTimeline {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .DeliverySection {
+        padding: 48px 0 40px;
+    }
+
+    .DeliveryHeader {
+        margin-bottom: 28px;
+        padding: 0 4px;
+    }
+
+    .DeliveryTitle {
+        font-size: 26px;
+    }
+
+    .DeliveryLead {
+        font-size: 15px;
+    }
+
+    .DeliveryTimelineWrap {
+        margin-bottom: 20px;
+        padding-left: 4px;
+    }
+
+    .DeliveryTimelineVerticalTrack {
+        display: block;
+        position: absolute;
+        left: calc(4px + 21px);
+        top: 22px;
+        bottom: 22px;
+        width: 3px;
+        z-index: 0;
+        transform: translateX(-50%);
+    }
+
+    .DeliveryTimeline {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .DeliveryStage {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 14px;
+        text-align: left;
+    }
+
+    .DeliveryCircle {
+        align-self: flex-start;
+        margin-bottom: 0;
+        width: 42px;
+        height: 42px;
+        font-size: 13px;
+        box-shadow: 0 2px 8px rgba(11, 46, 88, 0.12);
+    }
+
+    .DeliveryStageActive .DeliveryCircle {
+        transform: scale(1.06);
+    }
+
+    .DeliveryCard {
+        flex: 1;
+        min-width: 0;
+        padding: 16px 16px 14px;
+    }
+
+    .DeliveryStageActive .DeliveryCard {
+        transform: none;
+        box-shadow: 0 6px 20px rgba(11, 46, 88, 0.08);
+    }
+
+    .DeliveryCardTitle {
+        font-size: 16px;
+    }
+
+    .DeliveryCardBody,
+    .DeliveryCardOutput {
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .DeliveryTimelineLineProgress,
+    .DeliveryTimelineVerticalProgress {
+        transition: none;
+    }
+}
+
+@media (max-width: 991px) {
+    .DeliveryGovernanceGrid {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .DeliveryGovernancePointer {
+        min-width: 0;
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.35);
+        padding: 12px 14px;
+    }
+
+    .DeliveryGovernancePointer:first-child {
+        border-top: none;
+        padding-top: 4px;
+    }
+}
+
+.QuerySection {
+    background-color: #fff;
+    padding: 56px 0 48px;
+}
+
+.QueryHeader {
+    max-width: 720px;
+    margin: 0 auto 28px;
+    text-align: center;
+}
+
+.QueryLabel {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.QueryTitle {
+    color: #0b2e58;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 10px;
+}
+
+.QueryLead {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.QueryLayout {
+    display: grid;
+    grid-template-columns: minmax(0, 70fr) minmax(0, 30fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.QueryFlow {
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #f4f7f9;
+    padding: 24px 16px 22px;
+}
+
+.QueryFlowTrack {
+    width: 92%;
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.QueryChannels {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 0;
+}
+
+.QueryChannelPill {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0b2e58;
+    background: #fff;
+    border: 1px solid #d1d5db;
+    border-radius: 999px;
+    padding: 7px 16px;
+}
+
+.QueryFlowArrow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 26px;
+    margin: 2px 0;
+}
+
+.QueryFlowArrowLine {
+    display: block;
+    width: 2px;
+    height: 14px;
+    background: #64748b;
+}
+
+.QueryFlowArrowHead {
+    display: block;
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 7px solid #64748b;
+    margin-top: -1px;
+}
+
+.QueryStep {
+    width: 100%;
+    box-sizing: border-box;
+    background: #fff;
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 0;
+    text-align: center;
+}
+
+.QueryStepNeutral {
+    border: 2px solid #0b2e58;
+}
+
+.QueryStepAccent {
+    border: 2px solid #c80720;
+    background: #fff8f6;
+}
+
+.QueryStepSuccess {
+    border: 2px solid #2d5a3f;
+    background: #eaf5ed;
+}
+
+.QueryStepSuccess .QueryStepTitle {
+    color: #2d5a3f;
+}
+
+.QueryForkBlock {
+    width: 100%;
+    margin: 0;
+    align-self: stretch;
+}
+
+.QueryForkSvg,
+.QueryMergeSvg {
+    display: block;
+    width: 100%;
+    height: 32px;
+    margin: 0 0 2px;
+}
+
+.QueryMergeSvg {
+    margin: 4px 0 2px;
+}
+
+.QueryMergeMobileArrow {
+    display: none;
+}
+
+.QueryStepTitle {
+    color: #0b2e58;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.QueryDiamond {
+    color: #c80720;
+    font-weight: 400;
+}
+
+.QueryStepText {
+    font-size: 13px;
+    line-height: 1.55;
+    color: #64748b;
+    margin: 0;
+}
+
+.QueryRoutingGrid {
+    display: grid;
+    width: 100%;
+    box-sizing: border-box;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0;
+    align-items: stretch;
+}
+
+.QueryRoutingCard {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid #dde4ec;
+    border-radius: 10px;
+    padding: 14px 12px;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    box-shadow: 0 1px 2px rgba(11, 46, 88, 0.04);
+}
+
+.QueryRoutingLabel {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.QueryRoutingOwner {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0b2e58;
+    margin-bottom: 6px;
+}
+
+.QueryRoutingDetail {
+    font-size: 12px;
+    line-height: 1.45;
+    color: #64748b;
+    margin: 0;
+}
+
+.QueryFlowFooter {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #475569;
+    margin: 14px 0 0;
+    padding-top: 4px;
+    text-align: left;
+    max-width: 100%;
+}
+
+.QueryFlowFooterLead {
+    color: #c80720;
+    font-weight: 700;
+}
+
+.QueryFlowFooterIcon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    font-size: 14px;
+}
+
+.QuerySidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.QueryCommitments {
+    background-color: #0b2e58;
+    border-radius: 14px;
+    padding: 22px 18px 20px;
+    color: #fff;
+}
+
+.QueryCommitmentsTitle {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #fff;
+}
+
+.QueryPriorityRow {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.QueryPriorityRow:last-child {
+    margin-bottom: 0;
+}
+
+.QueryPriorityBadge {
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.QueryPriorityBadgeCritical {
+    background-color: #c80720;
+    color: #fff;
+}
+
+.QueryPriorityBadgeHigh {
+    background-color: #fff;
+    color: #0b2e58;
+}
+
+.QueryPriorityBadgeNormal {
+    background-color: #d1ddeb;
+    color: #0b2e58;
+}
+
+.QueryPriorityContent {
+    flex: 1;
+    min-width: 0;
+}
+
+.QueryPriorityTitle {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    line-height: 1.35;
+}
+
+.QueryPriorityDetail {
+    color: #c0d1e6;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.QueryEscalation {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #fff;
+    padding: 18px 16px;
+}
+
+.QueryEscalationTitle {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0b2e58;
+    margin-bottom: 12px;
+}
+
+.QueryEscalationList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.QueryEscalationList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #475569;
+    padding: 10px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.QueryEscalationList li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.QueryEscalationNumber {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: #0b2e58;
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+@media (max-width: 991px) {
+    .QueryLayout {
+        grid-template-columns: 1fr;
+    }
+
+    .QueryRoutingGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .QueryForkSvg,
+    .QueryMergeSvg {
+        display: none;
+    }
+
+    .QueryMergeMobileArrow {
+        display: flex;
+        justify-content: center;
+    }
+
+    .QueryTitle {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 575px) {
+    .QueryFlow {
+        padding: 18px 12px 16px;
+    }
+
+    .QueryFlowTrack {
+        width: 100%;
+    }
+
+    .QueryChannelPill {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+
+    .QueryStepTitle {
+        font-size: 14px;
+    }
+}
+
+.PortfolioSection {
+    background-color: #fff;
+    padding: 56px 0 48px;
+}
+
+.PortfolioIntro {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 36px;
+}
+
+.PortfolioLabel {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.PortfolioTitle {
+    color: #0b2e58;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 14px;
+}
+
+.PortfolioLead {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.65;
+    margin-bottom: 16px;
+}
+
+.PortfolioNotice {
+    display: inline-block;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #92400e;
+    background: #fffbeb;
+    border: 1px solid #fcd34d;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 0;
+}
+
+.FeaturedCaseStudy {
+    display: grid;
+    grid-template-columns: minmax(0, 30fr) minmax(0, 70fr);
+    gap: 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(11, 46, 88, 0.08);
+    background: #fff;
+}
+
+.FeaturedCaseStudyVisual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100%;
+    padding: 24px 22px;
+    background: linear-gradient(145deg, #0b2e58 0%, #0b2e58 55%, #6b1018 100%);
+    color: #fff;
+}
+
+.FeaturedCaseStudyBadges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.FeaturedBadgePrimary {
+    background-color: #c80720;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 6px 10px;
+    border-radius: 999px;
+}
+
+.FeaturedBadgeOutline {
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 6px 10px;
+    border-radius: 999px;
+}
+
+.PortfolioIllustration {
+    width: 100%;
+    max-width: 260px;
+    margin: 28px auto;
+}
+
+.FeaturedClientBlock {
+    margin-top: auto;
+}
+
+.FeaturedClientLabel {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #94a3b8;
+    margin-bottom: 4px;
+}
+
+.FeaturedClientName {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.FeaturedClientMeta {
+    font-size: 13px;
+    opacity: 0.85;
+    margin: 0;
+}
+
+.FeaturedCaseStudyContent {
+    padding: 28px 32px 32px;
+}
+
+.FeaturedTagline {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.FeaturedHeading {
+    color: #0b2e58;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 22px;
+}
+
+.FeaturedColumns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 22px;
+}
+
+.FeaturedColumnTitle {
+    color: #0b2e58;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.FeaturedColumnText {
+    font-size: 14px;
+    line-height: 1.65;
+    color: #64748b;
+    margin: 0;
+}
+
+.FeaturedList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.FeaturedList li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #475569;
+    margin-bottom: 8px;
+}
+
+.FeaturedCheck {
+    flex-shrink: 0;
+    margin-top: 3px;
+    font-size: 12px;
+}
+
+.FeaturedResults {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.FeaturedResultItem {
+    border-radius: 10px;
+    padding: 14px 16px;
+    text-align: left;
+}
+
+.FeaturedResultItemAccent {
+    background: #fef7f6;
+    border: 1px solid #f0b4b4;
+}
+
+.FeaturedResultItemNavy {
+    background: #f3f6fa;
+    border: 1px solid #c5d4e8;
+}
+
+.FeaturedResultValue {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.FeaturedResultValueNavy {
+    color: #0b2e58;
+}
+
+.FeaturedResultLabel {
+    display: block;
+    font-size: 12px;
+    color: #475569;
+    margin-top: 8px;
+    line-height: 1.45;
+}
+
+.FeaturedPromise {
+    background-color: #0b2e58;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: baseline;
+}
+
+.FeaturedPromiseLead {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.FeaturedPromiseText {
+    color: #fff;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.FeaturedCta {
+    margin: 0 0 12px;
+}
+
+.FeaturedFootnote {
+    font-size: 12px;
+    color: #94a3b8;
+    margin: 0;
+    line-height: 1.5;
+}
+
+@media (max-width: 991px) {
+    .FeaturedCaseStudy {
+        grid-template-columns: 1fr;
+    }
+
+    .FeaturedCaseStudyVisual {
+        min-height: 280px;
+    }
+
+    .FeaturedColumns {
+        grid-template-columns: 1fr;
+    }
+
+    .FeaturedResults {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .PortfolioTitle {
+        font-size: 30px;
+    }
+
+    .FeaturedHeading {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 575px) {
+    .FeaturedResults {
+        grid-template-columns: 1fr;
+    }
+
+    .FeaturedCaseStudyContent {
+        padding: 22px 18px 24px;
+    }
+}
+
+.HeroSection {
+    background: linear-gradient(135deg, #071f3d 0%, #0b2e58 45%, #0e3a6e 100%);
+    padding: 28px 0 56px;
+    color: #fff;
+    position: relative;
+    overflow-x: clip;
+}
+
+.HeroSection::before {
+    content: "";
+    position: absolute;
+    top: -80px;
+    right: -60px;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    pointer-events: none;
+}
+
+.HeroSection::after {
+    content: "";
+    position: absolute;
+    bottom: -120px;
+    left: -80px;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    pointer-events: none;
+}
+
+.HeroGrid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 36px 40px;
+    align-items: start;
+    position: relative;
+    z-index: 1;
+}
+
+.HeroCopy {
+    padding-top: 4px;
+    align-self: start;
+}
+
+@media (min-width: 1200px) {
+    .HeroCopy {
+        position: sticky;
+        top: 96px;
+    }
+}
+
+.HeroBadge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #c80720;
+    border: 1px solid rgba(200, 7, 32, 0.85);
+    border-radius: 999px;
+    padding: 6px 14px;
+    margin-bottom: 18px;
+}
+
+.HeroHeadline {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 18px;
+    color: #fff;
+}
+
+.HeroHeadlineAccent {
+    font-weight: 700;
+}
+
+.HeroIntro {
+    font-size: 15px;
+    line-height: 1.65;
+    color: #cbd5e1;
+    margin: 0 0 22px;
+    max-width: 620px;
+}
+
+.HeroBulletList {
+    list-style: none;
+    margin: 0 0 26px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.HeroBulletList li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #e2e8f0;
+}
+
+.HeroBulletIcon {
+    color: #c80720;
+    margin-top: 4px;
+    flex-shrink: 0;
+    font-size: 14px;
+}
+
+.HeroActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.HeroOutlineBtn {
+    display: inline-block;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.HeroOutlineBtn:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    border-color: #fff;
+}
+
+.HeroContactLead {
+    font-size: 13px;
+    color: #94a3b8;
+    margin: 0 0 6px;
+}
+
+.HeroContactLine {
+    font-size: 13px;
+    color: #cbd5e1;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.HeroContactStrong {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.HeroContactStrong:hover {
+    color: #fca5a5;
+}
+
+.HeroFormCard {
+    background: #fff;
+    border-radius: 14px;
+    padding: 22px 22px 24px;
+    border-top: 4px solid #c80720;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.22);
+    color: #0b2e58;
+    scroll-margin-top: 96px;
+}
+
+.HeroFormKicker {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin: 0 0 6px;
+}
+
+.HeroFormTitle {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0b2e58;
+    margin: 0 0 18px;
+    line-height: 1.3;
+}
+
+.HeroForm {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.HeroFormRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.HeroField {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #0b2e58;
+}
+
+.HeroField input,
+.HeroField select,
+.HeroField textarea {
+    width: 100%;
+    font-size: 14px;
+    font-weight: 400;
+    color: #1e293b;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 9px 11px;
+    background: #fff;
+}
+
+.HeroField textarea {
+    resize: vertical;
+    min-height: 88px;
+}
+
+.HeroField input:focus,
+.HeroField select:focus,
+.HeroField textarea:focus {
+    outline: 2px solid rgba(200, 7, 32, 0.35);
+    border-color: #c80720;
+}
+
+.HeroFieldError {
+    font-size: 12px;
+    font-weight: 500;
+    color: #c80720;
+    font-style: normal;
+}
+
+.HeroFieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+.HeroFieldsetLegend {
+    font-size: 12px;
+    font-weight: 600;
+    color: #0b2e58;
+    margin-bottom: 10px;
+    padding: 0;
+}
+
+.HeroChipGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.HeroChip {
+    font-size: 12px;
+    font-weight: 600;
+    color: #0b2e58;
+    background: #f8fafc;
+    border: 1px solid #d1d5db;
+    border-radius: 999px;
+    padding: 6px 12px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.HeroChip:hover {
+    border-color: #c80720;
+}
+
+.HeroChipActive {
+    background: #fff5f6;
+    border-color: #c80720;
+    color: #c80720;
+}
+
+.HeroToggleRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.HeroToggleBtn {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: #fff;
+    color: #0b2e58;
+    cursor: pointer;
+}
+
+.HeroToggleBtnActive {
+    border-color: #c80720;
+    background: #fff5f6;
+    color: #c80720;
+}
+
+.HeroCheckbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #64748b;
+    line-height: 1.45;
+    cursor: pointer;
+}
+
+.HeroCheckbox input {
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.HeroCheckbox a {
+    color: #0b2e58;
+    font-weight: 600;
+}
+
+.HeroTurnstile {
+    min-height: 65px;
+}
+
+.HeroSubmit {
+    width: 100%;
+    margin: 4px 0 0;
+}
+
+.HeroSubmit span {
+    font-size: 13px;
+}
+
+.HeroFormFoot {
+    text-align: center;
+    font-size: 12px;
+    color: #94a3b8;
+    margin: 0;
+}
+
+@media (max-width: 1199px) {
+    .HeroGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .HeroFormCard {
+        max-width: 560px;
+    }
+}
+
+@media (max-width: 767px) {
+    .HeroSection {
+        padding: 20px 0 44px;
+    }
+
+    .HeroHeadline {
+        font-size: 31px;
+    }
+
+    .HeroFormRow {
+        grid-template-columns: 1fr;
+    }
+}
+
+.BrandSectionWrap {
+    padding: 40px 0 8px;
+    background-color: #fff;
+}
+
+.StatsBar {
+    background-color: #edf1f6;
+    padding: 44px 0;
+}
+
+.StatsBarList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    text-align: center;
+}
+
+.StatsBarItem {
+    margin: 0;
+}
+
+.StatsBarValue {
+    margin: 0 0 8px;
+    line-height: 1;
+}
+
+.StatsBarNumber {
+    color: #0b2e58;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.StatsBarSuffix {
+    font-size: 28px;
+    font-weight: 700;
+    margin-left: 2px;
+}
+
+.StatsBarLabel {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.45;
+    margin: 0;
+    max-width: 200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 767px) {
+    .StatsBar {
+        padding: 36px 0;
+    }
+
+    .StatsBarList {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 20px;
+    }
+
+    .StatsBarNumber {
+        font-size: 34px;
+    }
+
+    .StatsBarSuffix {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 400px) {
+    .StatsBarList {
+        grid-template-columns: 1fr;
+    }
+}
+
+.LeversSection {
+    background-color: #fff;
+    padding: 56px 0 52px;
+}
+
+.LeversLabel {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.LeversTitle {
+    color: #0b2e58;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 12px;
+}
+
+.LeversLead {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.65;
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 36px;
+}
+
+.LeversGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.LeverCard {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #fff;
+    padding: 22px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    transition:
+        background-color 0.28s ease,
+        border-color 0.28s ease,
+        box-shadow 0.28s ease;
+}
+
+.LeverCard:hover {
+    background: #faf6f0;
+    border-color: #e8dfd3;
+    box-shadow: 0 6px 22px rgba(11, 46, 88, 0.07);
+}
+
+.LeverCard:hover .LeverIconWrap {
+    background: #c80720;
+}
+
+.LeverIconWrap {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background: #0b2e58;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    flex-shrink: 0;
+    transition: background-color 0.28s ease;
+}
+
+.LeverIcon {
+    color: #fff;
+    font-size: 18px;
+}
+
+.LeverCardTitle {
+    color: #0b2e58;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0 0 10px;
+}
+
+.LeverCardBody {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0 0 16px;
+    flex: 1;
+}
+
+.LeverCardKpis {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #475569;
+    margin: 0;
+    margin-top: auto;
+}
+
+.LeverCardKpis strong {
+    color: #0b2e58;
+    font-weight: 700;
+}
+
+@media (max-width: 991px) {
+    .LeversGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .LeversTitle {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 575px) {
+    .LeversGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .LeversSection {
+        padding: 44px 0 40px;
+    }
+
+    .LeversTitle {
+        font-size: 26px;
+    }
+}
+
+.IndustrySection {
+    background-color: #fff;
+    padding: 56px 0 52px;
+    border-top: 1px solid #e8edf3;
+}
+
+.IndustryLabel {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.IndustryTitle {
+    color: #0b2e58;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    max-width: 820px;
+    margin: 0 auto 12px;
+}
+
+.IndustryLead {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 32px;
+}
+
+.IndustryGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.IndustryCard {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 18px 16px 16px;
+    min-height: 132px;
+    cursor: pointer;
+    color: #fff;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.IndustryCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(11, 46, 88, 0.18);
+}
+
+.IndustryCard:focus-visible {
+    outline: 2px solid #c80720;
+    outline-offset: 3px;
+}
+
+.IndustryCardActive {
+    border-color: #c80720;
+    box-shadow: 0 0 0 1px #c80720;
+}
+
+.IndustrySelectedBadge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: rgba(255, 255, 255, 0.95);
+    color: #c80720;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+
+.IndustryCardIcon {
+    font-size: 22px;
+    margin-bottom: 12px;
+    opacity: 0.95;
+}
+
+.IndustryCardTitle {
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 6px;
+}
+
+.IndustryCardTags {
+    font-size: 11px;
+    line-height: 1.45;
+    opacity: 0.88;
+}
+
+.IndustryCardconstruction {
+    background: linear-gradient(145deg, #5c3d2e 0%, #8b5a42 55%, #a67c5b 100%);
+}
+
+.IndustryCardmanufacturing {
+    background: linear-gradient(145deg, #0b2e58 0%, #1a4a7a 55%, #2d6a9f 100%);
+}
+
+.IndustryCardretail {
+    background: linear-gradient(145deg, #3d2a5c 0%, #5c3d8b 55%, #7a5cad 100%);
+}
+
+.IndustryCardhealthcare {
+    background: linear-gradient(145deg, #1a4a4a 0%, #2d6a6a 55%, #3d8b8b 100%);
+}
+
+.IndustryCardecommerce {
+    background: linear-gradient(145deg, #5c4a2e 0%, #8b6b3d 55%, #a68b52 100%);
+}
+
+.IndustryCardhospitality {
+    background: linear-gradient(145deg, #3d2e5c 0%, #5a4585 55%, #7560a8 100%);
+}
+
+.IndustryCardtechnology {
+    background: linear-gradient(145deg, #0b2e58 0%, #143a66 55%, #1e4975 100%);
+}
+
+.IndustryCardai {
+    background: linear-gradient(145deg, #152a45 0%, #1e3d63 55%, #2a5291 100%);
+}
+
+.IndustryDetail {
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 6px 28px rgba(11, 46, 88, 0.06);
+}
+
+.IndustryDetailBanner {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px 26px;
+    color: #fff;
+}
+
+.IndustryBannerIcon {
+    font-size: 36px;
+    flex-shrink: 0;
+    opacity: 0.9;
+}
+
+.IndustryBannerLabel {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin: 0 0 6px;
+    opacity: 0.92;
+}
+
+.IndustryBannerHeadline {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.IndustryBannerconstruction {
+    background: linear-gradient(90deg, #c80720 0%, #5c3d2e 48%, #3d281c 100%);
+}
+
+.IndustryBannermanufacturing {
+    background: linear-gradient(90deg, #c80720 0%, #0b2e58 70%, #1a4a7a 100%);
+}
+
+.IndustryBannerretail {
+    background: linear-gradient(90deg, #c80720 0%, #5c3d8b 65%, #3d2a5c 100%);
+}
+
+.IndustryBannerhealthcare {
+    background: linear-gradient(90deg, #c80720 0%, #2d6a6a 65%, #1a4a4a 100%);
+}
+
+.IndustryBannerecommerce {
+    background: linear-gradient(90deg, #c80720 0%, #8b6b3d 65%, #5c4a2e 100%);
+}
+
+.IndustryBannerhospitality {
+    background: linear-gradient(90deg, #c80720 0%, #5a4585 65%, #3d2e5c 100%);
+}
+
+.IndustryBannertechnology {
+    background: linear-gradient(90deg, #c80720 0%, #0b2e58 75%, #143a66 100%);
+}
+
+.IndustryBannerai {
+    background: linear-gradient(90deg, #c80720 0%, #1e3d63 65%, #152a45 100%);
+}
+
+.IndustryDetailBody {
+    display: grid;
+    grid-template-columns: minmax(0, 65fr) minmax(0, 35fr);
+    gap: 0;
+    align-items: stretch;
+}
+
+.IndustryDetailMain {
+    padding: 26px 28px 28px;
+}
+
+.IndustryDetailIntro {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.65;
+    margin: 0 0 22px;
+}
+
+.IndustryDetailColumns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+}
+
+.IndustryDetailListTitle {
+    color: #0b2e58;
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 14px;
+}
+
+.IndustryDetailList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.IndustryDetailList li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #475569;
+}
+
+.IndustryBulletIcon {
+    color: #c80720;
+    font-size: 6px;
+    margin-top: 7px;
+    flex-shrink: 0;
+}
+
+.IndustryCheckIcon {
+    color: #0b2e58;
+    font-size: 12px;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.IndustryDetailAside {
+    background: #faf6f0;
+    border-left: 1px solid #ebe4d8;
+    padding: 24px 22px 26px;
+    display: flex;
+    flex-direction: column;
+}
+
+.IndustryAsideTitle {
+    color: #0b2e58;
+    font-size: 13px;
+    font-weight: 700;
+    margin: 0 0 12px;
+}
+
+.IndustryAsideTitle:not(:first-child) {
+    margin-top: 22px;
+}
+
+.IndustryKpiList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.IndustryKpiPill {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #0b2e58;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
+    padding: 6px 12px;
+    line-height: 1.3;
+}
+
+.IndustryFeaturedBlock {
+    margin: 0 0 8px;
+}
+
+.IndustryFeaturedHighlight {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+
+.IndustryFeaturedRest {
+    display: block;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #0b2e58;
+    font-weight: 600;
+}
+
+.IndustryCaseLink {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0b2e58;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    margin-bottom: 18px;
+}
+
+.IndustryCaseLink:hover {
+    color: #c80720;
+}
+
+.IndustryCta {
+    margin-top: auto;
+    width: 100%;
+    text-align: center;
+}
+
+.IndustryCta span {
+    display: block;
+    font-size: 14px;
+    line-height: 1.35;
+}
+
+@media (max-width: 1199px) {
+    .IndustryGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 991px) {
+    .IndustryDetailBody {
+        grid-template-columns: 1fr;
+    }
+
+    .IndustryDetailAside {
+        border-left: none;
+        border-top: 1px solid #ebe4d8;
+    }
+
+    .IndustryDetailColumns {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+}
+
+@media (max-width: 767px) {
+    .IndustryTitle {
+        font-size: 26px;
+    }
+
+    .IndustryGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .IndustryBannerHeadline {
+        font-size: 20px;
+    }
+
+    .IndustryDetailBanner {
+        padding: 18px 16px;
+    }
+
+    .IndustryDetailMain {
+        padding: 20px 16px;
+    }
+
+    .IndustryDetailAside {
+        padding: 20px 16px 22px;
+    }
+}
+
+.CaseStudiesSection {
+    background-color: #f3f4f6;
+    padding: 56px 0 64px;
+    scroll-margin-top: 96px;
+}
+
+.CaseStudiesTitle {
+    color: #0b2e58;
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 28px;
+    line-height: 1.25;
+}
+
+.CaseStudiesTabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+
+.CaseStudyTab {
+    border: 1px solid #d1d5db;
+    background: #fff;
+    color: #0b2e58;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.CaseStudyTab:hover {
+    border-color: #c80720;
+}
+
+.CaseStudyTabActive {
+    background-color: #c80720;
+    border-color: #c80720;
+    color: #fff;
+}
+
+.CaseStudyTabActive:hover {
+    color: #fff;
+}
+
+.CaseStudiesGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.CaseStudyCard {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: #fff;
+    transition: border-color 0.2s ease;
+}
+
+.CaseStudyCard:hover {
+    border-color: #c80720;
+}
+
+.CaseStudyCardHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background-color: #0b2e58;
+    padding: 14px 18px;
+}
+
+.CaseStudyHeaderIndustry,
+.CaseStudyHeaderFocus {
+    display: inline-block;
+    background-color: #fff;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-size: 11px;
+    line-height: 1.3;
+}
+
+.CaseStudyHeaderIndustry {
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.CaseStudyHeaderFocus {
+    color: #475569;
+    font-weight: 600;
+    text-align: right;
+}
+
+.CaseStudyCardBody {
+    padding: 18px 20px 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.CaseStudyTag {
+    display: inline-block;
+    background: #f1f5f9;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    width: fit-content;
+}
+
+.CaseStudyCardTitle {
+    color: #0b2e58;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.CaseStudyClient {
+    font-size: 13px;
+    color: #475569;
+    margin-bottom: 16px;
+}
+
+.CaseStudyClient strong {
+    color: #0b2e58;
+}
+
+.CaseStudySectionLabel {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.CaseStudyText {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #64748b;
+    margin-bottom: 14px;
+}
+
+.CaseStudyStats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.CaseStudyStat {
+    text-align: left;
+}
+
+.CaseStudyStatValue {
+    display: block;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.CaseStudyStatValueNavy {
+    color: #0b2e58;
+}
+
+.CaseStudyStatLabel {
+    display: block;
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.35;
+    margin-top: 6px;
+}
+
+@media (max-width: 1199px) {
+    .CaseStudiesGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .CaseStudiesSection {
+        padding: 40px 0 48px;
+    }
+
+    .CaseStudiesTitle {
+        font-size: 26px;
+    }
+
+    .CaseStudiesGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .CaseStudyStats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+}
+
+.AutomationSection {
+    background-color: #0b2e58;
+    padding: 64px 0;
+    color: #fff;
+}
+
+.AutomationLabel {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.AutomationHeadline {
+    color: #fff;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.AutomationBody {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 16px;
+    line-height: 1.65;
+    margin-bottom: 28px;
+}
+
+.AutomationCta {
+    margin: 0;
+}
+
+.AutomationGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.AutomationCard {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 10px;
+    padding: 22px 24px;
+    height: 100%;
+}
+
+.AutomationCard h3 {
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    line-height: 1.35;
+}
+
+.AutomationCard p {
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 14px;
+    line-height: 1.55;
+    margin: 0;
+}
+
+@media (max-width: 991px) {
+    .AutomationSection {
+        padding: 48px 0;
+    }
+
+    .AutomationHeadline {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 575px) {
+    .AutomationGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .AutomationHeadline {
+        font-size: 24px;
+    }
+}
+
+.FaqSection {
+    background-color: #fff;
+    padding: 56px 0 64px;
+}
+
+.FaqHeader {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.FaqLabel {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.FaqTitle {
+    color: #0b2e58;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0;
+}
+
+.FaqList {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.FaqItem {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.FaqItemOpen {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+}
+
+.FaqQuestion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    padding: 20px 24px;
+    border: none;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+    color: #0b2e58;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.FaqQuestion span:first-child {
+    flex: 1;
+}
+
+.FaqToggle {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1;
+    flex-shrink: 0;
+    width: 24px;
+    text-align: center;
+}
+
+.FaqAnswer {
+    padding: 0 24px 20px;
+}
+
+.FaqAnswer p {
+    margin: 0;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+@media (max-width: 767px) {
+    .FaqSection {
+        padding: 40px 0 48px;
+    }
+
+    .FaqTitle {
+        font-size: 26px;
+    }
+
+    .FaqQuestion {
+        font-size: 16px;
+        padding: 16px 18px;
+    }
+
+    .FaqAnswer {
+        padding: 0 18px 16px;
+    }
+}
+
+.CertSection {
+    background-color: #fff;
+    padding: 56px 0 52px;
+}
+
+.CertHeader {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px 32px;
+    margin-bottom: 32px;
+}
+
+.CertHeaderIntro {
+    flex: 1;
+    min-width: 0;
+    max-width: 720px;
+}
+
+.CertLabel {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.CertTitle {
+    color: #0b2e58;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+.CertLead {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.CertHeaderAction {
+    flex-shrink: 0;
+    padding-bottom: 4px;
+}
+
+.CertPartnershipsLink {
+    color: #0b2e58;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 0.2s ease;
+}
+
+.CertPartnershipsLink:hover {
+    color: #c80720;
+}
+
+.CertGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.CertCard {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f3f4f6;
+    min-height: 100%;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.CertCard:hover {
+    border-color: #cfd8e6;
+    box-shadow: 0 4px 16px rgba(11, 46, 88, 0.06);
+}
+
+.CertCardMedia {
+    flex-shrink: 0;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: 2px solid #e2e8f0;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 8px;
+}
+
+.CertCardMediaContain {
+    padding: 10px 8px;
+}
+
+.CertCardImage {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.CertCardBody {
+    min-width: 0;
+    flex: 1;
+}
+
+.CertCardTitle {
+    color: #0b2e58;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 6px;
+}
+
+.CertCardDesc {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+@media (max-width: 1199px) {
+    .CertGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .CertSection {
+        padding: 44px 0 40px;
+    }
+
+    .CertHeader {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .CertTitle {
+        font-size: 26px;
+    }
+
+    .CertHeaderAction {
+        padding-bottom: 0;
+    }
+
+    .CertGrid {
+        display: flex;
+        gap: 14px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 6px;
+        margin: 0 -12px;
+        padding-left: 12px;
+        padding-right: 12px;
+        scrollbar-width: thin;
+        scrollbar-color: #c80720 #e8edf3;
+    }
+
+    .CertGrid::-webkit-scrollbar {
+        height: 4px;
+    }
+
+    .CertGrid::-webkit-scrollbar-track {
+        background: #e8edf3;
+        border-radius: 4px;
+    }
+
+    .CertGrid::-webkit-scrollbar-thumb {
+        background: linear-gradient(90deg, #c80720, #e85a6b);
+        border-radius: 4px;
+    }
+
+    .CertCard {
+        flex: 0 0 min(88%, 320px);
+        scroll-snap-align: start;
+    }
+}
+
+.AuditCta {
+    background-color: #c80720;
+    padding: 40px 0;
+}
+
+.AuditCtaInner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.AuditCtaContent h2 {
+    color: #fff;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.AuditCtaContent p {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 0;
+    opacity: 0.95;
+}
+
+.AuditCtaBtn {
+    display: inline-block;
+    background-color: #fff;
+    color: #0b2e58;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: opacity 0.2s ease;
+    flex-shrink: 0;
+}
+
+.AuditCtaBtn:hover {
+    opacity: 0.92;
+    color: #0b2e58;
+}
+
+@media (max-width: 767px) {
+    .AuditCtaInner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .AuditCtaContent h2 {
+        font-size: 22px;
+    }
+}

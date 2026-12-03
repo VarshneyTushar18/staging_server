@@ -1721,6 +1721,10 @@ export default function Header() {
                         </div>
                      </li>
 
+                     <li className="ai-menu-item">
+                        <Link href="/business-consulting-services">Business Consulting</Link>
+                     </li>
+
                      <li className="HasChild">
                         <Link href="#">Resources</Link>
                         <ul className="Dropdown">
@@ -1777,6 +1781,11 @@ export default function Header() {
                         <button className="nav-link text-secondary aiservicetab" id="nav-aiservice-tab" data-bs-toggle="tab"
                            data-bs-target="#nav-aiservice" type="button" role="tab" aria-controls="nav-aiservice"
                            aria-selected="false">Let's Talk AI</button>
+                        <button className="nav-link text-secondary aiservicetab" id="nav-business-consulting-tab" data-bs-toggle="tab"
+                           data-bs-target="#nav-business-consulting" type="button" role="tab"
+                           aria-controls="nav-business-consulting" aria-selected="false">
+                           Business Consulting
+                        </button>
                      </div>
                   </nav>
                   <div className="tab-content" id="nav-tabContent">
@@ -4081,6 +4090,21 @@ export default function Header() {
                               </div>
                            </div>
                         </div>
+                     </div>
+                     <div
+                        className="tab-pane fade"
+                        id="nav-business-consulting"
+                        role="tabpanel"
+                        aria-labelledby="nav-business-consulting-tab"
+                        tabIndex="0"
+                     >
+                        <ul className="list-unstyled px-2 py-3 mb-0">
+                           <li>
+                              <Link href="/business-consulting-services" className="fw-semibold">
+                                 Business Consulting Services
+                              </Link>
+                           </li>
+                        </ul>
                      </div>
                   </div>
                   <hr />
