@@ -107,66 +107,68 @@ export default function BusinessConsultingServices() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 
-      <BusinessConsultingHero />
+      <div className={Style.BcPage}>
+        <BusinessConsultingHero />
 
-      <div className={Style.BrandSectionWrap}>
-        <BrandSection />
-      </div>
+        <div className={Style.BrandSectionWrap}>
+          <BrandSection />
+        </div>
 
-      <BusinessConsultingStats />
+        <BusinessConsultingStats />
 
-      <BusinessConsultingLevers />
+        <BusinessConsultingLevers />
 
-      <BusinessConsultingIndustryExpertise />
+        <BusinessConsultingIndustryExpertise />
 
-      <BusinessConsultingAuditCta />
+        <BusinessConsultingAuditCta />
 
-      <BusinessConsultingCertifications />
+        <BusinessConsultingCertifications />
 
-      <BusinessConsultingDeliveryProcess />
+        <BusinessConsultingDeliveryProcess />
 
-      <BusinessConsultingQueryHandling />
+        <BusinessConsultingQueryHandling />
 
-      <BusinessConsultingPortfolio />
+        <BusinessConsultingPortfolio />
 
-      <BusinessConsultingCaseStudies />
+        <BusinessConsultingCaseStudies />
 
-      <section className={Style.AutomationSection} aria-labelledby="automation-section-heading">
-        <div className="container">
-          <div className="row align-items-center g-4 g-lg-5">
-            <div className="col-lg-5">
-              <p className={`${Style.AutomationLabel} text-danger mb-0`}>
-                Consulting + automation, one team
-              </p>
-              <h2 id="automation-section-heading" className={Style.AutomationHeadline}>
-                Not sure if you need automation? That&apos;s part of the diagnosis.
-              </h2>
-              <p className={Style.AutomationBody}>
-                We fix the process first, then automate what&apos;s worth automating. Because
-                Tech2Globe also builds software, data pipelines and AI, recommendations go straight
-                into delivery — no hand-off to another vendor.
-              </p>
-              <ScrollToConsultationButton className={`button-red ${Style.AutomationCta}`}>
-                <span>Get a Free Automation Assessment</span>
-              </ScrollToConsultationButton>
-            </div>
-            <div className="col-lg-7">
-              <div className={Style.AutomationGrid}>
-                {automationCapabilities.map((item) => (
-                  <div key={item.title} className={Style.AutomationCard}>
-                    <h3>{item.title}</h3>
-                    <p>{item.description}</p>
-                  </div>
-                ))}
+        <section className={Style.AutomationSection} aria-labelledby="automation-section-heading">
+          <div className="container">
+            <div className="row align-items-center g-4 g-lg-5">
+              <div className="col-lg-5">
+                <p className={`${Style.AutomationLabel} text-danger mb-0`}>
+                  Consulting + automation, one team
+                </p>
+                <h2 id="automation-section-heading" className={Style.AutomationHeadline}>
+                  Not sure if you need automation? That&apos;s part of the diagnosis.
+                </h2>
+                <p className={Style.AutomationBody}>
+                  We fix the process first, then automate what&apos;s worth automating. Because
+                  Tech2Globe also builds software, data pipelines and AI, recommendations go straight
+                  into delivery — no hand-off to another vendor.
+                </p>
+                <ScrollToConsultationButton className={`button-red ${Style.AutomationCta}`}>
+                  <span>Get a Free Automation Assessment</span>
+                </ScrollToConsultationButton>
+              </div>
+              <div className="col-lg-7">
+                <div className={Style.AutomationGrid}>
+                  {automationCapabilities.map((item) => (
+                    <div key={item.title} className={Style.AutomationCard}>
+                      <h3>{item.title}</h3>
+                      <p>{item.description}</p>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <BusinessConsultingFaq faqs={faqs} />
+        <BusinessConsultingFaq faqs={faqs} />
 
-      <BusinessConsultingAuditCta />
+        <BusinessConsultingAuditCta />
+      </div>
     </>
   );
 }

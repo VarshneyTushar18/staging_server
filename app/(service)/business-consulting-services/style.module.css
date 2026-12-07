@@ -1,3 +1,11 @@
+.BcPage :global(.text-danger) {
+    color: #ff6900 !important;
+}
+
+.BcPage :global(.button-red) {
+    background-color: #ff6900;
+}
+
 .DeliverySection {
     background-color: #fff;
     padding: 56px 0 48px;
@@ -57,7 +65,7 @@
 }
 
 .DeliveryTimelineLineProgress {
-    background: #c80720;
+    background: #ff6900;
     transition: width 0.55s ease;
 }
 
@@ -81,9 +89,9 @@
 
 .DeliveryTimelineVerticalProgress {
     top: 0;
-    background: linear-gradient(180deg, #c80720 0%, #e85a6b 100%);
+    background: linear-gradient(180deg, #ff6900 0%, #ff944d 100%);
     transition: height 0.65s cubic-bezier(0.4, 0, 0.2, 1);
-    box-shadow: 0 0 8px rgba(200, 7, 32, 0.35);
+    box-shadow: 0 0 8px rgba(255, 105, 0, 0.35);
 }
 
 .DeliveryTimeline {
@@ -107,14 +115,14 @@
 }
 
 .DeliveryStage:focus-visible {
-    outline: 2px solid #c80720;
+    outline: 2px solid #ff6900;
     outline-offset: 4px;
     border-radius: 10px;
 }
 
 .DeliveryStageActive .DeliveryCircle {
     transform: scale(1.1);
-    box-shadow: 0 4px 14px rgba(200, 7, 32, 0.35);
+    box-shadow: 0 4px 14px rgba(255, 105, 0, 0.35);
 }
 
 .DeliveryStageActive .DeliveryCircleSuccess {
@@ -143,7 +151,7 @@
 }
 
 .DeliveryCircleHighlight {
-    background-color: #c80720;
+    background-color: #ff6900;
 }
 
 .DeliveryCircleSuccess {
@@ -513,7 +521,7 @@
 }
 
 .QueryStepAccent {
-    border: 2px solid #c80720;
+    border: 2px solid #ff6900;
     background: #fff8f6;
 }
 
@@ -556,7 +564,7 @@
 }
 
 .QueryDiamond {
-    color: #c80720;
+    color: #ff6900;
     font-weight: 400;
 }
 
@@ -629,7 +637,7 @@
 }
 
 .QueryFlowFooterLead {
-    color: #c80720;
+    color: #ff6900;
     font-weight: 700;
 }
 
@@ -684,7 +692,7 @@
 }
 
 .QueryPriorityBadgeCritical {
-    background-color: #c80720;
+    background-color: #ff6900;
     color: #fff;
 }
 
@@ -885,7 +893,7 @@
 }
 
 .FeaturedBadgePrimary {
-    background-color: #c80720;
+    background-color: #ff6900;
     color: #fff;
     font-size: 10px;
     font-weight: 700;
@@ -1158,8 +1166,8 @@
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: #c80720;
-    border: 1px solid rgba(200, 7, 32, 0.85);
+    color: #ff6900;
+    border: 1px solid rgba(255, 105, 0, 0.85);
     border-radius: 999px;
     padding: 6px 14px;
     margin-bottom: 18px;
@@ -1204,7 +1212,7 @@
 }
 
 .HeroBulletIcon {
-    color: #c80720;
+    color: #ff6900;
     margin-top: 4px;
     flex-shrink: 0;
     font-size: 14px;
@@ -1255,14 +1263,14 @@
 }
 
 .HeroContactStrong:hover {
-    color: #fca5a5;
+    color: #ffb380;
 }
 
 .HeroFormCard {
     background: #fff;
     border-radius: 14px;
     padding: 22px 22px 24px;
-    border-top: 4px solid #c80720;
+    border-top: 4px solid #ff6900;
     box-shadow: 0 16px 48px rgba(0, 0, 0, 0.22);
     color: #0b2e58;
     scroll-margin-top: 96px;
@@ -1326,14 +1334,14 @@
 .HeroField input:focus,
 .HeroField select:focus,
 .HeroField textarea:focus {
-    outline: 2px solid rgba(200, 7, 32, 0.35);
-    border-color: #c80720;
+    outline: 2px solid rgba(255, 105, 0, 0.35);
+    border-color: #ff6900;
 }
 
 .HeroFieldError {
     font-size: 12px;
     font-weight: 500;
-    color: #c80720;
+    color: #ff6900;
     font-style: normal;
 }
 
@@ -1370,13 +1378,13 @@
 }
 
 .HeroChip:hover {
-    border-color: #c80720;
+    border-color: #ff6900;
 }
 
 .HeroChipActive {
     background: #fff5f6;
-    border-color: #c80720;
-    color: #c80720;
+    border-color: #ff6900;
+    color: #ff6900;
 }
 
 .HeroToggleRow {
@@ -1397,9 +1405,9 @@
 }
 
 .HeroToggleBtnActive {
-    border-color: #c80720;
+    border-color: #ff6900;
     background: #fff5f6;
-    color: #c80720;
+    color: #ff6900;
 }
 
 .HeroCheckbox {
@@ -1430,6 +1438,12 @@
 .HeroSubmit {
     width: 100%;
     margin: 4px 0 0;
+    background-color: #c80720 !important;
+}
+
+.HeroSubmit:hover {
+    background-color: #c80720 !important;
+    opacity: 0.92;
 }
 
 .HeroSubmit span {
@@ -1604,7 +1618,7 @@
 }
 
 .LeverCard:hover .LeverIconWrap {
-    background: #c80720;
+    background: #ff6900;
 }
 
 .LeverIconWrap {
@@ -1740,13 +1754,13 @@
 }
 
 .IndustryCard:focus-visible {
-    outline: 2px solid #c80720;
+    outline: 2px solid #ff6900;
     outline-offset: 3px;
 }
 
 .IndustryCardActive {
-    border-color: #c80720;
-    box-shadow: 0 0 0 1px #c80720;
+    border-color: #ff6900;
+    box-shadow: 0 0 0 1px #ff6900;
 }
 
 .IndustrySelectedBadge {
@@ -1758,7 +1772,7 @@
     letter-spacing: 0.08em;
     text-transform: uppercase;
     background: rgba(255, 255, 255, 0.95);
-    color: #c80720;
+    color: #ff6900;
     padding: 3px 8px;
     border-radius: 4px;
 }
@@ -1853,35 +1867,35 @@
 }
 
 .IndustryBannerconstruction {
-    background: linear-gradient(90deg, #c80720 0%, #5c3d2e 48%, #3d281c 100%);
+    background: linear-gradient(90deg, #ff6900 0%, #5c3d2e 48%, #3d281c 100%);
 }
 
 .IndustryBannermanufacturing {
-    background: linear-gradient(90deg, #c80720 0%, #0b2e58 70%, #1a4a7a 100%);
+    background: linear-gradient(90deg, #ff6900 0%, #0b2e58 70%, #1a4a7a 100%);
 }
 
 .IndustryBannerretail {
-    background: linear-gradient(90deg, #c80720 0%, #5c3d8b 65%, #3d2a5c 100%);
+    background: linear-gradient(90deg, #ff6900 0%, #5c3d8b 65%, #3d2a5c 100%);
 }
 
 .IndustryBannerhealthcare {
-    background: linear-gradient(90deg, #c80720 0%, #2d6a6a 65%, #1a4a4a 100%);
+    background: linear-gradient(90deg, #ff6900 0%, #2d6a6a 65%, #1a4a4a 100%);
 }
 
 .IndustryBannerecommerce {
-    background: linear-gradient(90deg, #c80720 0%, #8b6b3d 65%, #5c4a2e 100%);
+    background: linear-gradient(90deg, #ff6900 0%, #8b6b3d 65%, #5c4a2e 100%);
 }
 
 .IndustryBannerhospitality {
-    background: linear-gradient(90deg, #c80720 0%, #5a4585 65%, #3d2e5c 100%);
+    background: linear-gradient(90deg, #ff6900 0%, #5a4585 65%, #3d2e5c 100%);
 }
 
 .IndustryBannertechnology {
-    background: linear-gradient(90deg, #c80720 0%, #0b2e58 75%, #143a66 100%);
+    background: linear-gradient(90deg, #ff6900 0%, #0b2e58 75%, #143a66 100%);
 }
 
 .IndustryBannerai {
-    background: linear-gradient(90deg, #c80720 0%, #1e3d63 65%, #152a45 100%);
+    background: linear-gradient(90deg, #ff6900 0%, #1e3d63 65%, #152a45 100%);
 }
 
 .IndustryDetailBody {
@@ -1934,7 +1948,7 @@
 }
 
 .IndustryBulletIcon {
-    color: #c80720;
+    color: #ff6900;
     font-size: 6px;
     margin-top: 7px;
     flex-shrink: 0;
@@ -2017,7 +2031,7 @@
 }
 
 .IndustryCaseLink:hover {
-    color: #c80720;
+    color: #ff6900;
 }
 
 .IndustryCta {
@@ -2256,12 +2270,12 @@
 }
 
 .CaseStudyTab:hover {
-    border-color: #c80720;
+    border-color: #ff6900;
 }
 
 .CaseStudyTabActive {
-    background-color: #c80720;
-    border-color: #c80720;
+    background-color: #ff6900;
+    border-color: #ff6900;
     color: #fff;
 }
 
@@ -2287,7 +2301,7 @@
 }
 
 .CaseStudyCard:hover {
-    border-color: #c80720;
+    border-color: #ff6900;
 }
 
 .CaseStudyCardHeader {
@@ -2677,7 +2691,7 @@
 }
 
 .CertPartnershipsLink:hover {
-    color: #c80720;
+    color: #ff6900;
 }
 
 .CertGrid {
@@ -2816,7 +2830,7 @@
 }
 
 .AuditCta {
-    background-color: #c80720;
+    background-color: #ff6900;
     padding: 40px 0;
 }
 

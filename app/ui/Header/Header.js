@@ -54,6 +54,9 @@ export default function Header() {
                            <li><Link href="career">Career</Link></li>
                         </ul>
                      </li>
+                     <li className="ai-menu-item">
+                        <Link href="/business-consulting-services">Business Consulting</Link>
+                     </li>
                      <li className="HasMegaChild">
                         <a href="#!">Services</a>
                         <div className="container-fluid megamenu">
@@ -1719,10 +1722,6 @@ export default function Header() {
                               </div>
                            </div>
                         </div>
-                     </li>
-
-                     <li className="ai-menu-item">
-                        <Link href="/business-consulting-services">Business Consulting</Link>
                      </li>
 
                      <li className="HasChild">
