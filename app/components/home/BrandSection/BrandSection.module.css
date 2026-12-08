@@ -1,26 +1,40 @@
 .BrandBox {
     background: #d8d8d86b;
-    padding-block: 14px;
+    padding-block: 12px;
+    padding-inline: 8px;
     border-radius: 4px;
     margin-inline: 1px !important;
     border: 1px solid rgba(0, 0, 0, 0.1);
-    gap: 50px;
+    gap: 8px;
+    flex-wrap: nowrap;
+    align-items: center;
 }
 
-@media (min-width: 1200px) {
-    .BrandBox {
-        gap: 35px;
-    }
+.brandItem {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: none;
+    padding-left: 4px !important;
+    padding-right: 4px !important;
 }
 
 .imgContainer {
-    height: 100% !important;
-    width: 85%;
-    margin: 0 auto 4px !important;
+    height: auto !important;
+    width: 72%;
+    max-width: 110px;
+    margin: 0 auto 2px !important;
+}
+
+.imgContainer img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 36px;
+    object-fit: contain;
 }
 
 .ratingContent {
     text-align: center;
+    overflow: hidden;
 }
 
 .starContainer {
@@ -33,12 +47,24 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 2px;
+    gap: 1px;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+}
+
+.starRow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    flex-shrink: 1;
+    min-width: 0;
 }
 
 .subStarContainer svg {
-    font-size: 13px;
-    padding: 2px;
+    font-size: 10px;
+    padding: 1px;
+    flex-shrink: 0;
 }
 
 .subStarContainer1 svg {
@@ -52,8 +78,8 @@
 .subStarContainer3 svg {
     color: #ffffff;
     background: #00b67a;
-    border-radius: 3px;
-    padding: 2px;
+    border-radius: 2px;
+    padding: 1px;
 }
 
 .subStarContainer4 svg {
@@ -65,39 +91,103 @@
 }
 
 .reviewNum {
-    padding: 0 7px;
+    padding: 0 3px;
     color: #323232;
-    font-size: 18px !important;
+    font-size: 13px !important;
+    font-weight: 600;
+    flex-shrink: 0;
 }
 
 .reviewCounter p {
-    font-size: 18px !important;
+    font-size: 12px !important;
     font-weight: 600;
-    margin: 4px 0px;
+    margin: 2px 0 0;
+    white-space: nowrap;
+}
+
+@media (min-width: 1200px) {
+    .BrandBox {
+        gap: 12px;
+        padding-inline: 12px;
+    }
+
+    .imgContainer {
+        width: 78%;
+        max-width: 130px;
+    }
+
+    .imgContainer img {
+        max-height: 42px;
+    }
+
+    .subStarContainer svg {
+        font-size: 11px;
+    }
+
+    .reviewNum {
+        font-size: 14px !important;
+        padding: 0 4px;
+    }
+
+    .reviewCounter p {
+        font-size: 13px !important;
+    }
 }
 
 @media (max-width: 991px) {
+    .BrandBox {
+        gap: 4px;
+        padding-inline: 4px;
+    }
+
+    .imgContainer {
+        width: 80%;
+        max-width: 90px;
+    }
+
+    .imgContainer img {
+        max-height: 30px;
+    }
+
     .subStarContainer svg {
-        font-size: 14px !important;
+        font-size: 9px !important;
+    }
+
+    .reviewNum {
+        font-size: 11px !important;
+        padding: 0 2px;
+    }
+
+    .reviewCounter p {
+        font-size: 10px !important;
     }
 }
 
 @media (max-width: 767px) {
     .BrandBox {
-        padding-top: 15px;
-        padding-bottom: 15px;
-        gap: 0px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        gap: 2px;
+        padding-inline: 4px;
     }
 
     .brandItem {
-        padding: 0 2px !important;
-        flex: 0 0 20%;
-        max-width: 20%;
+        padding: 0 1px !important;
+        flex: 1 1 0;
+        min-width: 0;
+        max-width: none;
+        overflow: hidden;
+    }
+
+    .ratingContent {
+        overflow: hidden;
+        width: 100%;
     }
 
     .imgContainer {
         width: 100% !important;
-        margin: 0 auto 4px !important;
+        max-width: 50px;
+        margin: 0 auto 3px !important;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -106,26 +196,69 @@
     .imgContainer img {
         width: 100% !important;
         height: auto !important;
-        max-width: 60px !important;
+        max-width: 50px !important;
+        max-height: 19px !important;
         object-fit: contain;
     }
 
-    .reviewNum {
-        font-size: 10px !important;
-        padding: 0 2px;
+    .subStarContainer {
+        flex-direction: column;
+        gap: 1px;
+        width: 100%;
+        white-space: normal;
     }
 
-    .subStarContainer {
-        gap: 1px;
+    .reviewNum {
+        font-size: 9.5px !important;
+        padding: 0;
+        line-height: 1.1;
+    }
+
+    .starRow {
+        gap: 0.5px;
     }
 
     .subStarContainer svg {
-        font-size: 7px !important;
-        padding: 1px;
+        font-size: 5.25px !important;
+        padding: 0;
+        width: 5.25px !important;
+        height: 5.25px !important;
+    }
+
+    .subStarContainer3 svg {
+        padding: 0.5px;
+        border-radius: 1px;
     }
 
     .reviewCounter p {
-        font-size: 9px !important;
-        margin: 2px 0px;
+        font-size: 7.5px !important;
+        margin: 2px 0 0;
+        line-height: 1.15;
+        white-space: normal;
+    }
+}
+
+@media (max-width: 400px) {
+    .imgContainer {
+        max-width: 42px;
+    }
+
+    .imgContainer img {
+        max-width: 42px !important;
+        max-height: 16px !important;
+    }
+
+    .reviewNum {
+        font-size: 8.5px !important;
+    }
+
+    .subStarContainer svg {
+        font-size: 4.2px !important;
+        width: 4.2px !important;
+        height: 4.2px !important;
+    }
+
+    .reviewCounter p {
+        font-size: 6.5px !important;
     }
 }

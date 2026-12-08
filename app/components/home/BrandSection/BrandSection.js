@@ -59,26 +59,28 @@ export default function BrandSection() {
     <section className="container pb-0">
       <div className={`row d-flex justify-content-center mb-2 ${Style.BrandBox}`}>
         {data.map((item, index) => (
-          <div key={index} className={`col col-md-3 col-lg-2 pt-3 pb-3 py-md-0 ${Style.brandItem}`}>
+          <div key={index} className={`pt-2 pb-2 py-md-0 ${Style.brandItem}`}>
             <div className={Style.ratingContent}>
               <div className={Style.imgContainer}>
                 <Image
                   src={item.img}
                   alt={item.alt}
-                  width={175}
-                  height={60}
+                  width={130}
+                  height={42}
                   className="img-fluid"
                 />
               </div>
               <div className={Style.starContainer}>
                 <div className={`${Style.subStarContainer} ${item.style}`}>
                   <span className={Style.reviewNum}>{item.rating}</span>
-                  {[...Array(item.full)].map((_, i) => (
-                    <FontAwesomeIcon key={`f-${i}`} icon={faSolidStar} />
-                  ))}
-                  {[...Array(item.empty)].map((_, i) => (
-                    <FontAwesomeIcon key={`e-${i}`} icon={faRegularStar} />
-                  ))}
+                  <span className={Style.starRow}>
+                    {[...Array(item.full)].map((_, i) => (
+                      <FontAwesomeIcon key={`f-${i}`} icon={faSolidStar} />
+                    ))}
+                    {[...Array(item.empty)].map((_, i) => (
+                      <FontAwesomeIcon key={`e-${i}`} icon={faRegularStar} />
+                    ))}
+                  </span>
                 </div>
                 <div className={Style.reviewCounter}>
                   <p>{item.reviews}</p>

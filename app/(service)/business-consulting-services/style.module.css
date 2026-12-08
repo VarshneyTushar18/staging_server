@@ -1292,6 +1292,49 @@
     line-height: 1.3;
 }
 
+.HeroContactFormWrap {
+    width: 100%;
+}
+
+.HeroContactFormWrap :global(.form-control) {
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    min-height: 42px;
+    font-size: 14px;
+    color: #0b2e58;
+    background: #fff;
+}
+
+.HeroContactFormWrap :global(textarea.form-control) {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.HeroContactFormWrap :global(.btn-danger),
+.HeroContactFormWrap :global(#contactFormSubmitBtn) {
+    width: 100%;
+    background-color: #c80720;
+    border-color: #c80720;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-top: 4px;
+}
+
+.HeroContactFormWrap :global(.btn-danger:hover),
+.HeroContactFormWrap :global(#contactFormSubmitBtn:hover) {
+    background-color: #a8061b;
+    border-color: #a8061b;
+    opacity: 0.95;
+}
+
+.HeroContactFormWrap :global(.text-danger) {
+    color: #ff6900 !important;
+    font-size: 12px;
+}
+
 .HeroForm {
     display: flex;
     flex-direction: column;
@@ -1482,7 +1525,7 @@
 }
 
 .BrandSectionWrap {
-    padding: 40px 0 8px;
+    padding: 0px 0 8px;
     background-color: #fff;
 }
 
@@ -1535,26 +1578,50 @@
 
 @media (max-width: 767px) {
     .StatsBar {
-        padding: 36px 0;
+        padding: 28px 0;
     }
 
     .StatsBarList {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 28px 20px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
     }
 
     .StatsBarNumber {
-        font-size: 34px;
+        font-size: 22px;
     }
 
     .StatsBarSuffix {
-        font-size: 22px;
+        font-size: 14px;
+        margin-left: 1px;
+    }
+
+    .StatsBarValue {
+        margin: 0 0 6px;
+    }
+
+    .StatsBarLabel {
+        font-size: 10px;
+        line-height: 1.3;
+        max-width: none;
+        padding: 0 2px;
     }
 }
 
 @media (max-width: 400px) {
     .StatsBarList {
-        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .StatsBarNumber {
+        font-size: 18px;
+    }
+
+    .StatsBarSuffix {
+        font-size: 12px;
+    }
+
+    .StatsBarLabel {
+        font-size: 9px;
     }
 }
 
