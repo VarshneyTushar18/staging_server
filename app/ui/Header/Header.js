@@ -1757,14 +1757,16 @@ export default function Header() {
 
 
 
-            <div className="offcanvas offcanvas-end offcanvasmobilecontainer" tabIndex="-1" id="offcanvasNavbar"
+            <div className="offcanvas offcanvas-end offcanvasmobilecontainer d-flex flex-column" tabIndex="-1" id="offcanvasNavbar"
                aria-labelledby="offcanvasNavbarLabel">
                <div className="offcanvas-header mob__client__logos__container row">
                   <button type="button" className="btn-close logs__client__close__btn" data-bs-dismiss="offcanvas"
                      aria-label="Close"></button>
                </div>
-               <a href="/scam-alert" className="button-red scam-btn mb-2" type="submit">Scam Alert</a>
-               <div className="offcanvas-body offcanvas-body-scrollbar dropdown__services__for__mobile">
+               <div className="offcanvas-body offcanvas-body-scrollbar dropdown__services__for__mobile flex-grow-1">
+                  <div className="mobile-menu-brand-top">
+                     <BrandSection variant="menu" />
+                  </div>
                   <nav>
                      <div className="nav nav-tabs d-flex flex-wrap justify-content-between mobiletabcontainer" id="nav-tab"
                         role="tablist">
@@ -4133,54 +4135,41 @@ export default function Header() {
                         CONTACT US
                      </a>
                   </form>
-                  <div className="row align-items-center mt-3 sidebar-contact-details-container">
-                     <div className="col-md-12 col-sm-6 py-2 d-flex align-items-center indian-data-text">
-                        <img className="lozad flag-icon"
-                           src="/images/bharat-flag-icon.svg"
-                           alt="India" />
-                        <div className="ms-3">
-                           <a href="tel:+91-9871102889">+91-9871102889 (HR)</a>
-                        </div>
-                     </div>
-                     <div className="col-md-12 col-sm-6 py-2 d-flex align-items-center indian-data-text">
-                        <img className="lozad flag-icon"
-                           src="/images/bharat-flag-icon.svg"
-                           alt="India" />
-                        <div className="ms-3">
-                           <a href="tel:+91-9899675039">+91-9899675039 (Sales)</a>
-                        </div>
-                     </div>
-                     <div className="col-md-12 col-sm-6 py-2 d-flex align-items-center">
-                        <img className="lozad flag-icon"
-                           src="/images/canada-flag-icon.svg"
-                           alt="Canada" />
-                        <div className="ms-3">
-                           <a href="tel:1-778-382-9628">+1-778-382-9628 (Sales)</a>
-                        </div>
-                     </div>
-                     <div className="col-md-12 col-sm-6 py-2 d-flex align-items-center">
-                        <img className="lozad flag-icon"
-                           src="/images/united-state-flag-icon.svg"
-                           alt="United States of America" />
-                        <div className="ms-3">
-                           <a href="tel:1-516-858-4836">+1-516-858-4836 (Sales)</a>
-                        </div>
-                     </div>
-                     <div className="col-md-12 col-sm-6 py-2 d-flex align-items-center mb-3">
-                        <img className="lozad flag-icon"
-                           src="/images/united-state-flag-icon.svg"
-                           alt="United States of America" />
-                        <div className="ms-3">
-                           <a href="tel:1-516-858-5840">+1-516-858-5840 (Sales)</a>
-                        </div>
-                     </div>
-                     <hr />
-                     <div className="col-md-12 col-sm-6 py-2 d-flex align-items-center">
-                        <i className="fa-solid fa-envelope text-danger fs-3"></i>
-                        <div className="ms-3">
-                           <a href="mailto:info@tech2globe.com">Info@tech2globe.com</a>
-                        </div>
-                     </div>
+                  <div className="mobile-menu-contact-strip sidebar-contact-details-container">
+                     <a href="tel:+91-9871102889" className="mobile-menu-contact-item">
+                        <img className="lozad mobile-menu-contact-flag" src="/images/bharat-flag-icon.svg" alt="India" />
+                        <span className="mobile-menu-contact-text">+91-9871102889</span>
+                        <span className="mobile-menu-contact-tag">HR</span>
+                     </a>
+                     <a href="tel:+91-9899675039" className="mobile-menu-contact-item">
+                        <img className="lozad mobile-menu-contact-flag" src="/images/bharat-flag-icon.svg" alt="India" />
+                        <span className="mobile-menu-contact-text">+91-9899675039</span>
+                        <span className="mobile-menu-contact-tag">Sales</span>
+                     </a>
+                     <a href="tel:1-778-382-9628" className="mobile-menu-contact-item">
+                        <img className="lozad mobile-menu-contact-flag" src="/images/canada-flag-icon.svg" alt="Canada" />
+                        <span className="mobile-menu-contact-text">+1-778-382-9628</span>
+                        <span className="mobile-menu-contact-tag">Sales</span>
+                     </a>
+                     <a href="tel:1-516-858-4836" className="mobile-menu-contact-item">
+                        <img className="lozad mobile-menu-contact-flag" src="/images/united-state-flag-icon.svg" alt="United States" />
+                        <span className="mobile-menu-contact-text">+1-516-858-4836</span>
+                        <span className="mobile-menu-contact-tag">Sales</span>
+                     </a>
+                     <a href="tel:1-516-858-5840" className="mobile-menu-contact-item">
+                        <img className="lozad mobile-menu-contact-flag" src="/images/united-state-flag-icon.svg" alt="United States" />
+                        <span className="mobile-menu-contact-text">+1-516-858-5840</span>
+                        <span className="mobile-menu-contact-tag">Sales</span>
+                     </a>
+                     <a href="mailto:info@tech2globe.com" className="mobile-menu-contact-item mobile-menu-contact-email">
+                        <span className="mobile-menu-contact-email-icon-wrap" aria-hidden="true">
+                           <FontAwesomeIcon icon={faEnvelope} className="mobile-menu-contact-email-icon" />
+                        </span>
+                        <span className="mobile-menu-contact-copy">
+                           <span className="mobile-menu-contact-text">Info@tech2globe.com</span>
+                           <span className="mobile-menu-contact-subline">Sales, support &amp; general inquiries</span>
+                        </span>
+                     </a>
                   </div>
                   <div className="newsletter__container__mobile">
                      <div className="row d-flex align-items-center justify-content-center mt-2">
@@ -4207,8 +4196,8 @@ export default function Header() {
                         </div>
                      </div>
                   </div>
-                  <BrandSection variant="menu" />
                </div>
+               <a href="/scam-alert" className="button-red scam-btn mb-2" type="submit">Scam Alert</a>
             </div>
 
          </header>
