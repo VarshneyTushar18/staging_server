@@ -1767,6 +1767,11 @@ export default function Header() {
                </div>
                <div className="offcanvas-body offcanvas-body-scrollbar dropdown__services__for__mobile flex-grow-1">
                   <div className="mobile-menu-top-block">
+                     <div className="mobile-menu-contact-cta mobile-menu-contact-cta--top">
+                        <a href="/contact-us" className="button-red mobile-menu-contact-us-btn" type="submit">
+                           Contact Us
+                        </a>
+                     </div>
                      <a href="mailto:info@tech2globe.com" className="mobile-menu-contact-item mobile-menu-contact-email mobile-menu-email-top">
                         <span className="mobile-menu-contact-email-icon-wrap" aria-hidden="true">
                            <FontAwesomeIcon icon={faEnvelope} className="mobile-menu-contact-email-icon" />
@@ -4138,11 +4143,6 @@ export default function Header() {
                            </li>
                         </ul>
                      </div>
-                  </div>
-                  <div className="mobile-menu-contact-cta">
-                     <a href="/contact-us" className="button-red mobile-menu-contact-us-btn" type="submit">
-                        Contact Us
-                     </a>
                   </div>
                   <div className="mobile-menu-contact-strip mobile-menu-phones-strip sidebar-contact-details-container">
                      <a href="tel:+91-9871102889" className="mobile-menu-contact-item">
