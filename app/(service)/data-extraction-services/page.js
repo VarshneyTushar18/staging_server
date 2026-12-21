@@ -792,38 +792,40 @@ export default function DataExtraction() {
                                     Why Choose Tech2Globe for Data Extraction?
                                 </h4>
 
-                                {whyChooseItems.map((item) => (
-                                    <div className="row mb-3" key={item.title}>
+                                <div className={Style.WhyChooseList}>
+                                    {whyChooseItems.map((item) => (
+                                        <div className={`row mb-3 ${Style.WhyChooseRow}`} key={item.title}>
+                                            <div className="col-xxl-1 col-xl-1 col-lg-1 col-md-1 col-sm-4 col-4">
+                                                <div className={Style.ImageBox}>
+                                                    <Image
+                                                        src={item.image}
+                                                        alt={item.alt}
+                                                        width={100}
+                                                        height={100}
+                                                    />
+                                                </div>
+                                            </div>
+                                            <div className="col-xxl-11 col-xl-11 col-lg-11 col-md-12 col-sm-12 col-12">
+                                                <h6 className="fw-semibold">{item.title}</h6>
+                                                <p className="para-text mb-0">{item.text}</p>
+                                            </div>
+                                        </div>
+                                    ))}
+
+                                    <div className={`row mb-3 ${Style.WhyChooseRow}`}>
                                         <div className="col-xxl-1 col-xl-1 col-lg-1 col-md-1 col-sm-4 col-4">
                                             <div className={Style.ImageBox}>
-                                                <Image
-                                                    src={item.image}
-                                                    alt={item.alt}
-                                                    width={100}
-                                                    height={100}
-                                                />
+                                                <span className={Style.FallbackIcon} aria-hidden="true">
+                                                    <FaGlobe />
+                                                </span>
                                             </div>
                                         </div>
                                         <div className="col-xxl-11 col-xl-11 col-lg-11 col-md-12 col-sm-12 col-12">
-                                            <h6 className="fw-semibold">{item.title}</h6>
-                                            <p className="para-text mb-0">{item.text}</p>
+                                            <h6 className="fw-semibold">Global Client Support</h6>
+                                            <p className="para-text mb-0">
+                                                Tech2Globe supports businesses across different markets and industries through its global operations and data processing capabilities.
+                                            </p>
                                         </div>
-                                    </div>
-                                ))}
-
-                                <div className="row mb-3">
-                                    <div className="col-xxl-1 col-xl-1 col-lg-1 col-md-1 col-sm-4 col-4">
-                                        <div className={Style.ImageBox}>
-                                            <span className={Style.FallbackIcon} aria-hidden="true">
-                                                <FaGlobe />
-                                            </span>
-                                        </div>
-                                    </div>
-                                    <div className="col-xxl-11 col-xl-11 col-lg-11 col-md-12 col-sm-12 col-12">
-                                    <h6 className="fw-semibold">Global Client Support</h6>
-                                        <p className="para-text mb-0">
-                                            Tech2Globe supports businesses across different markets and industries through its global operations and data processing capabilities.
-                                        </p>
                                     </div>
                                 </div>
 

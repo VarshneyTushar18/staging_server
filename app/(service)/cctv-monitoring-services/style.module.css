@@ -113,3 +113,18 @@
     background-color: #a01a22;
     color: #fff;
 }
+
+@media (max-width: 767px) {
+    .ContentDiv h2,
+    .ContentDiv h3 {
+        font-size: 20px !important;
+        line-height: 1.35;
+        font-weight: 700;
+    }
+
+    .ContentDiv h5 {
+        font-size: 18px;
+        line-height: 1.35;
+        font-weight: 600;
+    }
+}

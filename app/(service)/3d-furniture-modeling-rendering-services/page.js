@@ -831,7 +831,7 @@ export default function FurnitureModeling() {
                             <div className={Style.ContentDiv}>
                                 <h2 className="pt-3">Bring Your Furniture Designs to Life</h2>
                                 <p>Have furniture designs that need accurate 3D models, realistic renders, or digital-ready assets? Our 3D furniture modeling experts can help you turn your product designs into high-quality digital assets for eCommerce, catalogs, marketing, AR, and virtual experiences.</p>
-                                <a href="mailto:info@tech2globe.com" className="btn btn-danger px-4 py-2 text-decoration-none">
+                                <a href="mailto:info@tech2globe.com" className="btn btn-danger px-4 py-2 text-decoration-none mb-4 mb-lg-0">
                                     Talk to Our 3D Furniture Experts
                                 </a>
                             </div>

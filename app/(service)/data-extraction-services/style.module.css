@@ -129,6 +129,61 @@
     font-size: 36px;
 }
 
+@media (max-width: 767px) {
+    .WhyChooseList .WhyChooseRow {
+        --bs-gutter-x: 0;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-bottom: 14px !important;
+        padding: 1rem 0.875rem;
+        background: #fff;
+        border: 1px solid #e9ecef;
+        border-radius: 12px;
+        box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    }
+
+    .WhyChooseList .WhyChooseRow > [class*="col-"] {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+
+    .WhyChooseList .ImageBox {
+        width: 100%;
+        max-width: 108px;
+        margin: 0 auto 12px;
+        padding: 6px;
+        border: 1px solid #e9ecef;
+        border-radius: 10px;
+    }
+
+    .WhyChooseList .ImageBox img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+        border-radius: 6px;
+        object-fit: cover;
+    }
+
+    .WhyChooseList .FallbackIcon {
+        min-height: 72px;
+        font-size: calc(36px * 0.9);
+    }
+
+    .WhyChooseList h6 {
+        font-size: 16px;
+        line-height: 1.35;
+        margin-bottom: 8px;
+    }
+
+    .WhyChooseList .para-text {
+        font-size: 14px;
+        line-height: 1.5;
+        text-align: center;
+    }
+}
+
 .CtaBlock {
     background-color: #f7f7f7;
     border: 1px solid #e5e5e5;
@@ -187,8 +242,23 @@
     }
 }
 
-@media (max-width: 575px) {
+@media (max-width: 767px) {
     .FormatList {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .FormatItem {
+        padding: 10px 8px;
+        gap: 6px;
+        font-size: 12px;
+        line-height: 1.35;
+        align-items: flex-start;
+    }
+
+    .FormatIcon {
+        font-size: calc(18px * 0.9);
+        flex-shrink: 0;
+        margin-top: 2px;
     }
 }

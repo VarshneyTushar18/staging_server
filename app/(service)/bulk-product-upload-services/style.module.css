@@ -83,3 +83,17 @@
     column-gap: 30px;
     margin-bottom: 16px;
 }
+
+@media (max-width: 767px) {
+    .ContentDiv h2 {
+        font-size: 20px !important;
+        line-height: 1.35;
+        font-weight: 700;
+    }
+
+    .ImageBox h4 {
+        font-size: 18px !important;
+        line-height: 1.35;
+        font-weight: 700;
+    }
+}

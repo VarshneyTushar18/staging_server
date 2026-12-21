@@ -5,9 +5,77 @@
     border-radius: 4px;
     margin-inline: 1px !important;
     border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.desktopBrandRow {
     gap: 8px;
     flex-wrap: nowrap;
     align-items: center;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.mobileBrandSlider {
+    display: none;
+    position: relative;
+    align-items: center;
+}
+
+.brandSwiper {
+    overflow: hidden;
+    flex: 1;
+    min-width: 0;
+    padding-inline: 22px !important;
+}
+
+.sliderArrow {
+    position: absolute;
+    top: 50%;
+    z-index: 3;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 36px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #64748b;
+    opacity: 0.38;
+    cursor: pointer;
+    transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.sliderArrow svg {
+    font-size: 13px;
+}
+
+.sliderArrow:hover:not(.sliderArrowDisabled) {
+    opacity: 0.72;
+    color: #0b2e58;
+}
+
+.sliderArrowDisabled {
+    opacity: 0.14;
+    cursor: default;
+    pointer-events: none;
+}
+
+.sliderArrowPrev {
+    left: 0;
+}
+
+.sliderArrowNext {
+    right: 0;
+}
+
+.brandSlide {
+    height: auto;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
 }
 
 .brandItem {
@@ -34,31 +102,32 @@
 
 .ratingContent {
     text-align: center;
-    overflow: hidden;
+    overflow: visible;
 }
 
 .starContainer {
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 2px;
+    width: 100%;
 }
 
 .subStarContainer {
-    display: flex;
+    display: inline-grid;
+    grid-template-columns: auto auto;
     align-items: center;
     justify-content: center;
-    gap: 1px;
-    flex-wrap: nowrap;
-    white-space: nowrap;
+    column-gap: 3px;
+    max-width: 100%;
 }
 
 .starRow {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     gap: 1px;
-    flex-shrink: 1;
-    min-width: 0;
+    flex-shrink: 0;
 }
 
 .subStarContainer svg {
@@ -101,8 +170,9 @@
 .reviewCounter p {
     font-size: 12px !important;
     font-weight: 600;
-    margin: 2px 0 0;
+    margin: 0;
     white-space: nowrap;
+    line-height: 1.3;
 }
 
 @media (min-width: 1200px) {
@@ -134,131 +204,73 @@
     }
 }
 
-@media (max-width: 991px) {
+@media (max-width: 991px) and (min-width: 768px) {
     .BrandBox {
         gap: 4px;
         padding-inline: 4px;
     }
 
-    .imgContainer {
+    .desktopBrandRow .imgContainer {
         width: 80%;
         max-width: 90px;
     }
 
-    .imgContainer img {
+    .desktopBrandRow .imgContainer img {
         max-height: 30px;
     }
 
-    .subStarContainer svg {
+    .desktopBrandRow .subStarContainer svg {
         font-size: 9px !important;
     }
 
-    .reviewNum {
+    .desktopBrandRow .reviewNum {
         font-size: 11px !important;
         padding: 0 2px;
     }
 
-    .reviewCounter p {
+    .desktopBrandRow .reviewCounter p {
         font-size: 10px !important;
     }
 }
 
 @media (max-width: 767px) {
-    .BrandBox {
-        padding-top: 10px;
-        padding-bottom: 10px;
-        gap: 2px;
-        padding-inline: 4px;
+    .desktopBrandRow {
+        display: none !important;
     }
 
-    .brandItem {
-        padding: 0 1px !important;
-        flex: 1 1 0;
-        min-width: 0;
-        max-width: none;
-        overflow: hidden;
-    }
-
-    .ratingContent {
-        overflow: hidden;
-        width: 100%;
-    }
-
-    .imgContainer {
-        width: 100% !important;
-        max-width: 50px;
-        margin: 0 auto 3px !important;
+    .mobileBrandSlider {
         display: flex;
-        justify-content: center;
-        align-items: center;
     }
 
-    .imgContainer img {
-        width: 100% !important;
-        height: auto !important;
-        max-width: 50px !important;
-        max-height: 19px !important;
-        object-fit: contain;
-    }
-
-    .subStarContainer {
-        flex-direction: column;
-        gap: 1px;
+    /* Slider cards reuse the same .brandItem rules as desktop — no size overrides */
+    .mobileBrandSlider .brandItem {
+        flex: 1 1 0;
         width: 100%;
-        white-space: normal;
+        min-width: 0;
     }
 
-    .reviewNum {
-        font-size: 9.5px !important;
-        padding: 0;
-        line-height: 1.1;
-    }
-
-    .starRow {
-        gap: 0.5px;
-    }
-
-    .subStarContainer svg {
-        font-size: 5.25px !important;
-        padding: 0;
-        width: 5.25px !important;
-        height: 5.25px !important;
-    }
-
-    .subStarContainer3 svg {
-        padding: 0.5px;
-        border-radius: 1px;
-    }
-
-    .reviewCounter p {
-        font-size: 7.5px !important;
-        margin: 2px 0 0;
-        line-height: 1.15;
-        white-space: normal;
+    .mobileBrandSlider .ratingContent {
+        width: 100%;
     }
 }
 
-@media (max-width: 400px) {
-    .imgContainer {
-        max-width: 42px;
-    }
+/* Mobile nav drawer — always use slider, match legacy dashed strip */
+.menuBrandSection {
+    width: 100%;
+    padding: 0;
+    margin-top: 8px;
+}
 
-    .imgContainer img {
-        max-width: 42px !important;
-        max-height: 16px !important;
-    }
+.BrandBoxMenu {
+    background: rgb(221 219 215 / 33%);
+    border: 1px dashed rgb(207 205 201 / 64%);
+    margin-inline: 0 !important;
+}
 
-    .reviewNum {
-        font-size: 8.5px !important;
-    }
+.menuBrandSection .desktopBrandRow {
+    display: none !important;
+}
 
-    .subStarContainer svg {
-        font-size: 4.2px !important;
-        width: 4.2px !important;
-        height: 4.2px !important;
-    }
-
-    .reviewCounter p {
-        font-size: 6.5px !important;
-    }
+.menuBrandSection .mobileBrandSlider {
+    display: flex !important;
 }

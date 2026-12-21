@@ -132,6 +132,26 @@
     margin-bottom: 0;
 }
 
+@media (max-width: 767px) {
+    .ServicesRow {
+        --bs-gutter-x: 10px;
+    }
+
+    .ServicesRow .ImageBox {
+        padding: 0.75rem 0.5rem;
+    }
+
+    .ServicesRow .ImageBox h6 {
+        font-size: 13px;
+        line-height: 1.3;
+    }
+
+    .ServicesRow .ImageBox img {
+        width: calc(55px * 0.9);
+        height: auto;
+    }
+}
+
 .IndustryGrid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);

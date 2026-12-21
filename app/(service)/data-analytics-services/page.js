@@ -612,10 +612,10 @@ export default function DataAnalytics() {
                                     </span>
                                     Our Data Analytics Services
                                 </h2>
-                                <div className="row pb-4">
+                                <div className={`row pb-4 ${Style.ServicesRow}`}>
                                     {serviceHighlightImages.map((item) => (
                                         <div
-                                            className="col-lg-3 col-md-3 col-sm-6 col-xs-12 pb-3"
+                                            className="col-6 col-md-3 col-lg-3 pb-3"
                                             key={item.title}
                                         >
                                             <div className={Style.ImageBox}>

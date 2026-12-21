@@ -1002,10 +1002,10 @@ export default function ProductDataEntryServices() {
                 <p className="para-text">
                   Our product data entry and catalog support can be adapted for different industries, including:
                 </p>
-                <div className="row">
+                <div className={`row ${Style.IndustryRow}`}>
                   {industryImages.map((industry) => (
                     <div
-                      className="col-lg-3 col-md-3 col-sm-6 col-xs-12 pb-3"
+                      className="col-6 col-md-3 col-lg-3 pb-3"
                       key={industry.name}
                     >
                       <div className={Style.ImageBox}>

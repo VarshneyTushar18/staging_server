@@ -387,11 +387,15 @@ export default function AmazonConsulting() {
                     <div className="row">
                         <div className="col-lg-12 col-md-12 col-sm-12 col-xs-12">
                             <div className={Style.ContentDiv}>
-                                <h1 className="text-center text-danger pb-3">Amazon Consulting Services to Boost Your Sales</h1>
+                                <h1 className={`text-center text-danger pb-3 ${Style.IntroHeading}`}>
+                                    Amazon Consulting Services to Boost Your Sales
+                                </h1>
                                 <p className="text-center">Are you struggling to grow your sales on Amazon? Our Amazon consulting services help sellers and vendors increase visibility, win the Buy Box, and improve profits. With expert strategies for PPC campaigns, product listings, account management, and global selling, we make Amazon growth simple and effective.</p>
                             </div>
                             <div className={Style.ContentDiv}>
-                                <h2 className="text-center pt-3 pb-3">What Are Amazon Consulting Services?</h2>
+                                <h2 className={`text-center pt-3 pb-3 ${Style.IntroHeading}`}>
+                                    What Are Amazon Consulting Services?
+                                </h2>
                                 <p className="text-center"><strong>Amazon consulting and services</strong> are designed to help online retailers better prepare for and protect themselves against seasonality and variability, which are even more difficult to deal with than physical stores.</p>
                                 <p className="text-center">Our <strong>Amazon consulting services</strong> are customized according to your business and these solutions can handle your concerns accordingly. Collaboration, research on competitors, and Amazon&apos;s marketing strategy are all components incorporated into understanding your customer base and the factors influencing their purchasing decisions. Doing things on your own can be a challenging task. Therefore, our specialists are here to assist you in navigating Amazon and the future of online retail stores. Thus, find out how you can get Amazon consulting assistance of the highest quality in a short amount of time from our experts.</p>
                             </div>
@@ -697,7 +701,9 @@ export default function AmazonConsulting() {
 
             <div className={Style.ContentDiv}>
                 <div className="container">
-                    <h2 className="pt-5 pb-4 text-danger text-center">Why Choose Tech2globe for Amazon Seller Consulting</h2>
+                    <h2 className={`pt-5 pb-4 text-danger text-center ${Style.IntroHeading}`}>
+                        Why Choose Tech2globe for Amazon Seller Consulting
+                    </h2>
                     <div className={`${Style.IcoCardTwo} row`}>
                         <div className="col-lg-4 col-md-4 col-sm-12 col-xs-12">
                             <div className={`${Style.IcoCardBlock}`}>
@@ -739,7 +745,9 @@ export default function AmazonConsulting() {
             </div>
 
             <div className={Style.ContentDiv}>
-                <h2 className="pt-3 pb-4 text-danger text-center">Major Categories We Work For</h2>
+                <h2 className={`pt-3 pb-4 text-danger text-center ${Style.IntroHeading}`}>
+                    Major Categories We Work For
+                </h2>
                 <div className="container">
                     <div className="row">
                         <div className={`${Style.DesktopInner} col-md-12`}>

@@ -88,6 +88,52 @@
 }
 
 @media (max-width:767px){
+    .ContentDiv h2 {
+        font-size: 20px !important;
+        line-height: 1.35;
+        font-weight: 700;
+    }
+
+    .ImageBox {
+        display: grid !important;
+        grid-template-columns: auto 1fr;
+        align-items: start;
+        column-gap: 12px;
+        row-gap: 4px;
+        text-align: left;
+    }
+
+    .ImageBox > span {
+        grid-column: 1;
+        grid-row: 1 / -1;
+        align-self: start;
+        line-height: 0;
+    }
+
+    .ImageBox img {
+        width: calc(55px * 0.9);
+        height: auto;
+    }
+
+    .ImageBox h6 {
+        grid-column: 2;
+        grid-row: 1;
+        margin: 0;
+        font-size: 18px !important;
+        line-height: 1.35;
+        font-weight: 700;
+        text-align: left;
+    }
+
+    .ImageBox p {
+        grid-column: 2;
+        grid-row: 2;
+        margin: 0;
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.45;
+    }
+
     .ToolsList{
         -webkit-column-count: 1;
         -moz-column-count: 1;

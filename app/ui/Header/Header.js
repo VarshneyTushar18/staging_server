@@ -3,7 +3,7 @@ import Style from "./Header.module.css";
 import { faAngleDoubleRight, faEnvelope, faPhone } from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
 import Image from "next/image";
-import { FaStar, FaStarHalf } from "react-icons/fa";
+import BrandSection from "@/app/components/home/BrandSection/BrandSection";
 export default function Header() {
    return (
       <>
@@ -53,9 +53,6 @@ export default function Header() {
                            <li><Link href="life-at-tech2globe">Life at Tech2globe</Link></li>
                            <li><Link href="career">Career</Link></li>
                         </ul>
-                     </li>
-                     <li className="ai-menu-item">
-                        <Link href="/business-consulting-services">Business Consulting</Link>
                      </li>
                      <li className="HasMegaChild">
                         <a href="#!">Services</a>
@@ -1606,7 +1603,10 @@ export default function Header() {
                         </div>
 
                      </li>
-                     <li className="HasMegaChild ai-menu-item">
+                     <li className="nav-highlight-consulting">
+                        <Link href="/business-consulting-services">Business Consulting</Link>
+                     </li>
+                     <li className="HasMegaChild nav-highlight-ai">
                         <a href="#!">Lets Talk AI</a>
                         <div className="container-fluid megamenu">
                            <div className="h-100">
@@ -1766,7 +1766,7 @@ export default function Header() {
                <a href="/scam-alert" className="button-red scam-btn mb-2" type="submit">Scam Alert</a>
                <div className="offcanvas-body offcanvas-body-scrollbar dropdown__services__for__mobile">
                   <nav>
-                     <div className="nav nav-tabs d-flex justify-content-between mobiletabcontainer" id="nav-tab"
+                     <div className="nav nav-tabs d-flex flex-wrap justify-content-between mobiletabcontainer" id="nav-tab"
                         role="tablist">
                         <button className="nav-link text-secondary" id="nav-home-tab" data-bs-toggle="tab"
                            data-bs-target="#nav-home" type="button" role="tab" aria-controls="nav-home"
@@ -1777,14 +1777,35 @@ export default function Header() {
                         <button className="nav-link text-secondary" id="nav-technologies-tab" data-bs-toggle="tab"
                            data-bs-target="#nav-technologies" type="button" role="tab" aria-controls="nav-technologies"
                            aria-selected="false">Technologies</button>
-                        <button className="nav-link text-secondary aiservicetab" id="nav-aiservice-tab" data-bs-toggle="tab"
-                           data-bs-target="#nav-aiservice" type="button" role="tab" aria-controls="nav-aiservice"
-                           aria-selected="false">Let's Talk AI</button>
-                        <button className="nav-link text-secondary aiservicetab" id="nav-business-consulting-tab" data-bs-toggle="tab"
-                           data-bs-target="#nav-business-consulting" type="button" role="tab"
-                           aria-controls="nav-business-consulting" aria-selected="false">
-                           Business Consulting
-                        </button>
+                        <div
+                           className="mobile-ai-consulting-tabs w-100"
+                           role="presentation"
+                        >
+                           <button
+                              className="nav-link text-secondary aiservicetab"
+                              id="nav-aiservice-tab"
+                              data-bs-toggle="tab"
+                              data-bs-target="#nav-aiservice"
+                              type="button"
+                              role="tab"
+                              aria-controls="nav-aiservice"
+                              aria-selected="false"
+                           >
+                              Let&apos;s Talk AI
+                           </button>
+                           <button
+                              className="nav-link text-secondary aiservicetab"
+                              id="nav-business-consulting-tab"
+                              data-bs-toggle="tab"
+                              data-bs-target="#nav-business-consulting"
+                              type="button"
+                              role="tab"
+                              aria-controls="nav-business-consulting"
+                              aria-selected="false"
+                           >
+                              Business Consulting
+                           </button>
+                        </div>
                      </div>
                   </nav>
                   <div className="tab-content" id="nav-tabContent">
@@ -4108,8 +4129,9 @@ export default function Header() {
                   </div>
                   <hr />
                   <form className="d-flex mt-2" role="search">
-                     <a href="/contact-us" className="button-red" type="submit">GET A
-                        PROPOSAL</a>
+                     <a href="/contact-us" className="button-red" type="submit">
+                        CONTACT US
+                     </a>
                   </form>
                   <div className="row align-items-center mt-3 sidebar-contact-details-container">
                      <div className="col-md-12 col-sm-6 py-2 d-flex align-items-center indian-data-text">
@@ -4185,109 +4207,7 @@ export default function Header() {
                         </div>
                      </div>
                   </div>
-                  <div className="row brands__logs__container d-flex justify-content-center">
-                     <div className="col-6">
-                        <div className="rating__content__container">
-                           <div className="img__container">
-                              <img src="/images/stats-clutch.png" alt="Tech2Globe Clutch Reviews" className="w-100" />
-                           </div>
-                           <div className="star__container">
-                              <div className="sub__star__container sub__star__container1">
-                                 <span className="review__num">5.0</span>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                              </div>
-                              <div className="review__counter">
-                                 <p>45+ Reviews</p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div className="col-6">
-                        <div className="rating__content__container">
-                           <div className="img__container">
-                              <img src="/images/stats-google.png" alt="Tech2Globe Google Reviews" className="w-100" />
-                           </div>
-                           <div className="star__container">
-                              <div className="sub__star__container sub__star__container2">
-                                 <span className="review__num">4.0</span>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-regular fa-star"></i>
-                              </div>
-                              <div className="review__counter">
-                                 <p>395+ Reviews</p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div className="col-6">
-                        <div className="rating__content__container">
-                           <div className="img__container">
-                              <img src="/images/stats-trustpilot.png" alt="Tech2Globe Trustpilot Reviews" className="w-100" />
-                           </div>
-                           <div className="star__container">
-                              <div className="sub__star__container sub__star__container3">
-                                 <span className="review__num">4.2</span>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-regular fa-star"></i>
-                              </div>
-                              <div className="review__counter">
-                                 <p>5+ Reviews</p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div className="col-6">
-                        <div className="rating__content__container">
-                           <div className="img__container">
-                              <img src="/images/stats-designrush.png" alt="Tech2Globe Design Rush Reviews" className="w-100" />
-                           </div>
-                           <div className="star__container">
-                              <div className="sub__star__container sub__star__container4">
-                                 <span className="review__num">4.9</span>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-regular fa-star"></i>
-                              </div>
-                              <div className="review__counter">
-                                 <p>20+ Reviews</p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div className="col-6">
-                        <div className="rating__content__container">
-                           <div className="img__container">
-                              <img src="/images/stats-goodfirm.png" alt="Tech2Globe Good Firm Reviews" className="w-100" />
-                           </div>
-                           <div className="star__container">
-                              <div className="sub__star__container sub__star__container5">
-                                 <span className="review__num">5.0</span>
-                                 <i className="fa-solid fa-star"></i>
-                                 <FaStarHalf />
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-solid fa-star"></i>
-                                 <i className="fa-regular fa-star"></i>
-                              </div>
-                              <div className="review__counter">
-                                 <p>30+ Reviews</p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
+                  <BrandSection variant="menu" />
                </div>
             </div>
 

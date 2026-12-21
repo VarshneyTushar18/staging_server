@@ -667,7 +667,7 @@ export default function BiConsulting() {
                             ensure agility, scalability, and performance.</p>
                     </div>
 
-                    <div className="container d-flex flex-wrap justify-content-center align-items-center gap-3 pb-5">
+                    <div className={`container ${Style.TechLogos} pb-5`}>
                         <img src="images/services/bi-technologies/amazon-redshift.png" alt="Amazon Redshift integration with Power BI"
                             title="Amazon Redshift for scalable Power BI data warehousing" className="img-fluid" />
 
