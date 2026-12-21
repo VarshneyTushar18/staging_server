@@ -4,6 +4,7 @@ import { faAngleDoubleRight, faEnvelope, faPhone } from "@fortawesome/free-solid
 import Link from "next/link";
 import Image from "next/image";
 import BrandSection from "@/app/components/home/BrandSection/BrandSection";
+import MobileOffcanvasTabs from "@/app/ui/Header/MobileOffcanvasTabs";
 export default function Header() {
    return (
       <>
@@ -1759,26 +1760,26 @@ export default function Header() {
 
             <div className="offcanvas offcanvas-end offcanvasmobilecontainer d-flex flex-column" tabIndex="-1" id="offcanvasNavbar"
                aria-labelledby="offcanvasNavbarLabel">
+               <MobileOffcanvasTabs />
                <div className="offcanvas-header mob__client__logos__container row">
                   <button type="button" className="btn-close logs__client__close__btn" data-bs-dismiss="offcanvas"
                      aria-label="Close"></button>
                </div>
                <div className="offcanvas-body offcanvas-body-scrollbar dropdown__services__for__mobile flex-grow-1">
-                  <div className="mobile-menu-brand-top">
-                     <BrandSection variant="menu" />
+                  <div className="mobile-menu-top-block">
+                     <a href="mailto:info@tech2globe.com" className="mobile-menu-contact-item mobile-menu-contact-email mobile-menu-email-top">
+                        <span className="mobile-menu-contact-email-icon-wrap" aria-hidden="true">
+                           <FontAwesomeIcon icon={faEnvelope} className="mobile-menu-contact-email-icon" />
+                        </span>
+                        <span className="mobile-menu-contact-copy">
+                           <span className="mobile-menu-contact-text">Info@tech2globe.com</span>
+                           <span className="mobile-menu-contact-subline">Sales, support &amp; general inquiries</span>
+                        </span>
+                     </a>
                   </div>
                   <nav>
                      <div className="nav nav-tabs d-flex flex-wrap justify-content-between mobiletabcontainer" id="nav-tab"
                         role="tablist">
-                        <button className="nav-link text-secondary" id="nav-home-tab" data-bs-toggle="tab"
-                           data-bs-target="#nav-home" type="button" role="tab" aria-controls="nav-home"
-                           aria-selected="true">About</button>
-                        <button className="nav-link text-secondary active" id="nav-profile-tab" data-bs-toggle="tab"
-                           data-bs-target="#nav-profile" type="button" role="tab" aria-controls="nav-profile"
-                           aria-selected="false">Services</button>
-                        <button className="nav-link text-secondary" id="nav-technologies-tab" data-bs-toggle="tab"
-                           data-bs-target="#nav-technologies" type="button" role="tab" aria-controls="nav-technologies"
-                           aria-selected="false">Technologies</button>
                         <div
                            className="mobile-ai-consulting-tabs w-100"
                            role="presentation"
@@ -1808,6 +1809,15 @@ export default function Header() {
                               Business Consulting
                            </button>
                         </div>
+                        <button className="nav-link text-secondary" id="nav-home-tab" data-bs-toggle="tab"
+                           data-bs-target="#nav-home" type="button" role="tab" aria-controls="nav-home"
+                           aria-selected="true">About</button>
+                        <button className="nav-link text-secondary active" id="nav-profile-tab" data-bs-toggle="tab"
+                           data-bs-target="#nav-profile" type="button" role="tab" aria-controls="nav-profile"
+                           aria-selected="false">Services</button>
+                        <button className="nav-link text-secondary" id="nav-technologies-tab" data-bs-toggle="tab"
+                           data-bs-target="#nav-technologies" type="button" role="tab" aria-controls="nav-technologies"
+                           aria-selected="false">Technologies</button>
                      </div>
                   </nav>
                   <div className="tab-content" id="nav-tabContent">
@@ -4129,13 +4139,12 @@ export default function Header() {
                         </ul>
                      </div>
                   </div>
-                  <hr />
-                  <form className="d-flex mt-2" role="search">
-                     <a href="/contact-us" className="button-red" type="submit">
-                        CONTACT US
+                  <div className="mobile-menu-contact-cta">
+                     <a href="/contact-us" className="button-red mobile-menu-contact-us-btn" type="submit">
+                        Contact Us
                      </a>
-                  </form>
-                  <div className="mobile-menu-contact-strip sidebar-contact-details-container">
+                  </div>
+                  <div className="mobile-menu-contact-strip mobile-menu-phones-strip sidebar-contact-details-container">
                      <a href="tel:+91-9871102889" className="mobile-menu-contact-item">
                         <img className="lozad mobile-menu-contact-flag" src="/images/bharat-flag-icon.svg" alt="India" />
                         <span className="mobile-menu-contact-text">+91-9871102889</span>
@@ -4160,15 +4169,6 @@ export default function Header() {
                         <img className="lozad mobile-menu-contact-flag" src="/images/united-state-flag-icon.svg" alt="United States" />
                         <span className="mobile-menu-contact-text">+1-516-858-5840</span>
                         <span className="mobile-menu-contact-tag">Sales</span>
-                     </a>
-                     <a href="mailto:info@tech2globe.com" className="mobile-menu-contact-item mobile-menu-contact-email">
-                        <span className="mobile-menu-contact-email-icon-wrap" aria-hidden="true">
-                           <FontAwesomeIcon icon={faEnvelope} className="mobile-menu-contact-email-icon" />
-                        </span>
-                        <span className="mobile-menu-contact-copy">
-                           <span className="mobile-menu-contact-text">Info@tech2globe.com</span>
-                           <span className="mobile-menu-contact-subline">Sales, support &amp; general inquiries</span>
-                        </span>
                      </a>
                   </div>
                   <div className="newsletter__container__mobile">
@@ -4196,8 +4196,13 @@ export default function Header() {
                         </div>
                      </div>
                   </div>
+                  <div className="mobile-menu-brand-bottom">
+                     <BrandSection variant="menu" />
+                  </div>
                </div>
-               <a href="/scam-alert" className="button-red scam-btn mb-2" type="submit">Scam Alert</a>
+               <a href="/scam-alert" className="button-red scam-btn" type="submit">
+                  Scam Alert
+               </a>
             </div>
 
          </header>

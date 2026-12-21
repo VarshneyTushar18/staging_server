@@ -775,16 +775,65 @@ button#nav-home-tab {
 .offcanvasmobilecontainer > a.scam-btn {
   display: block;
   flex-shrink: 0;
-  margin: 8px 10px 12px;
+  margin: 12px 10px;
   text-align: center;
 }
 
-.dropdown__services__for__mobile .mobile-menu-brand-top {
-  margin: 0 0 12px;
+.dropdown__services__for__mobile {
+  --mobile-menu-section-gap: 12px;
+}
+
+.dropdown__services__for__mobile > .mobile-menu-top-block {
   padding-top: 14px;
 }
 
-.dropdown__services__for__mobile .mobile-menu-brand-top section {
+.dropdown__services__for__mobile > nav,
+.dropdown__services__for__mobile > #nav-tabContent,
+.dropdown__services__for__mobile > .newsletter__container__mobile,
+.dropdown__services__for__mobile > .mobile-menu-brand-bottom {
+  margin-top: var(--mobile-menu-section-gap);
+}
+
+.dropdown__services__for__mobile > .mobile-menu-contact-cta {
+  margin-top: var(--mobile-menu-section-gap);
+  margin-bottom: var(--mobile-menu-section-gap);
+}
+
+.dropdown__services__for__mobile > .mobile-menu-phones-strip {
+  margin-top: 0;
+}
+
+.dropdown__services__for__mobile .mobile-menu-contact-cta .mobile-menu-contact-us-btn {
+  display: block;
+  width: 100%;
+  margin: 0 !important;
+  text-align: center;
+}
+
+.dropdown__services__for__mobile .mobile-menu-top-block {
+  margin-bottom: 0;
+}
+
+.dropdown__services__for__mobile .mobile-menu-email-top {
+  display: flex;
+  width: 100%;
+  margin-top: 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #f0f4fa 0%, #e8eef7 100%);
+  border: 1px solid rgba(35, 66, 104, 0.12);
+  box-shadow: none;
+}
+
+.dropdown__services__for__mobile .mobile-menu-email-top:hover {
+  box-shadow: 0 2px 6px rgba(20, 30, 70, 0.1);
+}
+
+.dropdown__services__for__mobile .mobile-menu-brand-bottom {
+  margin-bottom: 8px;
+}
+
+.dropdown__services__for__mobile .mobile-menu-brand-bottom section {
   margin-top: 0 !important;
 }
 
@@ -792,7 +841,9 @@ button#nav-home-tab {
   display: grid;
   grid-template-columns: 1fr;
   gap: 5px;
-  margin: 12px 0 10px;
+  margin-left: 0;
+  margin-right: 0;
+  margin-bottom: 0;
   padding: 8px 10px;
   border-radius: 8px;
   background: linear-gradient(135deg, #f0f4fa 0%, #e8eef7 100%);
@@ -1691,6 +1742,17 @@ h1 {
   margin-top: 10px!important;
 }
 
+#nav-tab .mobile-ai-consulting-tabs {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 6px;
+  flex: 0 0 100%;
+  width: 100%;
+  margin-top: 0;
+  order: -1;
+}
+
 .mobile-ai-consulting-tabs {
   display: flex;
   flex-direction: row;
@@ -1732,7 +1794,35 @@ h1 {
   transition: background-color 0.3s ease, color 0.3s ease !important;
 }
 
-.dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button.aiservicetab:not(.active):not(:hover) {
-  background: #234268 !important;
-  color: #fff !important;
+.dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-business-consulting-tab.aiservicetab {
+  animation: navConsultingTextBlink 2s ease-in-out infinite;
+  color: #234268 !important;
+  font-weight: 600 !important;
+  background-color: rgba(35, 66, 104, 0.12) !important;
+  border-radius: 4px !important;
+}
+
+.dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-aiservice-tab.aiservicetab {
+  animation: navAiTextBlink 1.65s ease-in-out infinite;
+  animation-delay: 0.35s;
+  color: #c01f29 !important;
+  font-weight: 600 !important;
+  background-color: rgba(192, 31, 41, 0.12) !important;
+  border-radius: 4px !important;
+}
+
+.dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-business-consulting-tab.aiservicetab:hover,
+.dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-business-consulting-tab.aiservicetab:focus,
+.dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-business-consulting-tab.aiservicetab.active {
+  animation: none;
+  color: #234268 !important;
+  background-color: rgba(35, 66, 104, 0.32) !important;
+}
+
+.dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-aiservice-tab.aiservicetab:hover,
+.dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-aiservice-tab.aiservicetab:focus,
+.dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-aiservice-tab.aiservicetab.active {
+  animation: none;
+  color: #c01f29 !important;
+  background-color: rgba(192, 31, 41, 0.32) !important;
 }
