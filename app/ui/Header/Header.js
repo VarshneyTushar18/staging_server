@@ -1782,6 +1782,7 @@ export default function Header() {
                         </span>
                      </a>
                   </div>
+                  <div className="mobile-menu-nav-panel">
                   <nav>
                      <div className="nav nav-tabs d-flex flex-wrap justify-content-between mobiletabcontainer" id="nav-tab"
                         role="tablist">
@@ -1790,7 +1791,7 @@ export default function Header() {
                            role="presentation"
                         >
                            <button
-                              className="nav-link text-secondary aiservicetab"
+                              className="nav-link aiservicetab"
                               id="nav-aiservice-tab"
                               data-bs-toggle="tab"
                               data-bs-target="#nav-aiservice"
@@ -1802,7 +1803,7 @@ export default function Header() {
                               Let&apos;s Talk AI
                            </button>
                            <button
-                              className="nav-link text-secondary aiservicetab"
+                              className="nav-link aiservicetab"
                               id="nav-business-consulting-tab"
                               data-bs-toggle="tab"
                               data-bs-target="#nav-business-consulting"
@@ -4144,6 +4145,7 @@ export default function Header() {
                         </ul>
                      </div>
                   </div>
+                  </div>
                   <div className="mobile-menu-contact-strip mobile-menu-phones-strip sidebar-contact-details-container">
                      <a href="tel:+91-9871102889" className="mobile-menu-contact-item">
                         <img className="lozad mobile-menu-contact-flag" src="/images/bharat-flag-icon.svg" alt="India" />
@@ -4174,10 +4176,8 @@ export default function Header() {
                   <div className="newsletter__container__mobile">
                      <div className="row d-flex align-items-center justify-content-center mt-2">
                         <div className="col-12">
-                           <p className="mb-0">Get a Free Audit & Proposal</p>
+                           <p className="mb-2">Subscribe to our Newsletter today</p>
                         </div>
-                     </div>
-                     <div className="row d-flex align-items-center justify-content-center mt-2">
                         <form id="subscriber_form">
                            <div className="col-8 pe-2">
                               <div className="email__input__mob">
@@ -4191,9 +4191,6 @@ export default function Header() {
                               </div>
                            </div>
                         </form>
-                        <div className="col-12">
-                           <p>Subscribe to our Newsletter today</p>
-                        </div>
                      </div>
                   </div>
                   <div className="mobile-menu-brand-bottom">

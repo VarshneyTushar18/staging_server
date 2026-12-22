@@ -660,7 +660,7 @@ button#nav-home-tab {
 }
 
 
-.dropdown__services__for__mobile .nav-tabs button.active {
+.dropdown__services__for__mobile .nav-tabs button.active:not(.aiservicetab) {
   background: none !important;
   border-bottom: 2px solid #c01f29;
 }
@@ -781,17 +781,48 @@ button#nav-home-tab {
 
 .dropdown__services__for__mobile {
   --mobile-menu-section-gap: 12px;
+  --mobile-menu-font-size: 14px;
+  font-size: var(--mobile-menu-font-size);
 }
 
 .dropdown__services__for__mobile > .mobile-menu-top-block {
   padding-top: 14px;
 }
 
-.dropdown__services__for__mobile > nav,
-.dropdown__services__for__mobile > #nav-tabContent,
+.dropdown__services__for__mobile > .mobile-menu-nav-panel,
 .dropdown__services__for__mobile > .newsletter__container__mobile,
 .dropdown__services__for__mobile > .mobile-menu-brand-bottom {
   margin-top: var(--mobile-menu-section-gap);
+}
+
+.dropdown__services__for__mobile .mobile-menu-nav-panel {
+  padding: 10px 10px 12px;
+  border-radius: 8px;
+  background: #f4f3f2;
+  border: 1px solid rgba(35, 66, 104, 0.1);
+}
+
+.dropdown__services__for__mobile .mobile-menu-nav-panel > #nav-tabContent {
+  margin-top: 8px;
+}
+
+.dropdown__services__for__mobile .mobile-menu-nav-panel .nav-tabs button:not(.aiservicetab) {
+  font-size: var(--mobile-menu-font-size);
+}
+
+.dropdown__services__for__mobile .mobile-menu-nav-panel .accordion-button,
+.dropdown__services__for__mobile .mobile-menu-nav-panel .accordion-button a,
+.dropdown__services__for__mobile .mobile-menu-nav-panel #nav-tabContent .accordion-body ul li a,
+.dropdown__services__for__mobile .mobile-menu-nav-panel .accordion__item__megamenu a {
+  font-size: var(--mobile-menu-font-size);
+}
+
+.dropdown__services__for__mobile .newsletter__container__mobile p {
+  font-size: var(--mobile-menu-font-size);
+}
+
+.dropdown__services__for__mobile .newsletter__container__mobile button.btn__subscribe__mob {
+  font-size: var(--mobile-menu-font-size);
 }
 
 .dropdown__services__for__mobile > .mobile-menu-phones-strip {
@@ -857,7 +888,7 @@ button#nav-home-tab {
   border-radius: 6px;
   background: #fff;
   color: #1a2b42;
-  font-size: 13px;
+  font-size: var(--mobile-menu-font-size, 14px);
   line-height: 1.3;
   text-decoration: none;
   box-shadow: 0 1px 2px rgba(20, 30, 70, 0.06);
@@ -929,7 +960,7 @@ button#nav-home-tab {
 
 .dropdown__services__for__mobile .mobile-menu-contact-subline {
   color: #5a6b7d;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 400;
   line-height: 1.25;
 }
@@ -1777,51 +1808,51 @@ h1 {
   justify-content: center !important;
   width: auto !important;
   min-width: 0 !important;
-  min-height: 42px !important;
+  min-height: 44px !important;
   margin: 0 !important;
-  padding: 9px 6px !important;
-  font-size: 12px !important;
-  font-weight: 500 !important;
-  line-height: 1.3 !important;
+  padding: 10px 8px !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
   letter-spacing: 0.35px !important;
   text-align: center !important;
+  text-transform: uppercase !important;
   white-space: normal !important;
   border: none !important;
-  border-radius: 0 !important;
+  border-bottom: none !important;
+  border-radius: 4px !important;
   outline: none !important;
-  box-shadow: none !important;
-  transition: background-color 0.3s ease, color 0.3s ease !important;
+  box-shadow: 0 2px 4px rgba(20, 30, 70, 0.12) !important;
+  animation: none !important;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease !important;
 }
 
 .dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-business-consulting-tab.aiservicetab {
-  animation: navConsultingTextBlink 2s ease-in-out infinite;
-  color: #234268 !important;
-  font-weight: 600 !important;
-  background-color: rgba(35, 66, 104, 0.12) !important;
-  border-radius: 4px !important;
+  color: #fff !important;
+  background-color: #234268 !important;
 }
 
 .dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-aiservice-tab.aiservicetab {
-  animation: navAiTextBlink 1.65s ease-in-out infinite;
-  animation-delay: 0.35s;
-  color: #c01f29 !important;
-  font-weight: 600 !important;
-  background-color: rgba(192, 31, 41, 0.12) !important;
-  border-radius: 4px !important;
+  color: #fff !important;
+  background-color: #c01f29 !important;
 }
 
 .dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-business-consulting-tab.aiservicetab:hover,
 .dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-business-consulting-tab.aiservicetab:focus,
 .dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-business-consulting-tab.aiservicetab.active {
-  animation: none;
-  color: #234268 !important;
-  background-color: rgba(35, 66, 104, 0.32) !important;
+  color: #fff !important;
+  background-color: #1a3350 !important;
+  filter: brightness(1.05);
 }
 
 .dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-aiservice-tab.aiservicetab:hover,
 .dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-aiservice-tab.aiservicetab:focus,
 .dropdown__services__for__mobile .nav-tabs .mobile-ai-consulting-tabs button#nav-aiservice-tab.aiservicetab.active {
-  animation: none;
-  color: #c01f29 !important;
-  background-color: rgba(192, 31, 41, 0.32) !important;
+  color: #fff !important;
+  background-color: #a81a23 !important;
+  filter: brightness(1.05);
+}
+
+.dropdown__services__for__mobile .mobile-ai-consulting-tabs {
+  margin-bottom: 8px;
 }
