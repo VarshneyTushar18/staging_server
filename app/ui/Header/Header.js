@@ -1829,7 +1829,7 @@ export default function Header() {
                   <div className="tab-content" id="nav-tabContent">
                      <div className="tab-pane fade" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab"
                         tabIndex="0">
-                        <div className="accordion" id="accordionNavProfile">
+                        <div className="accordion" id="accordionNavAbout">
                            <div className="accordion-item">
                               <h2 className="accordion-header">
                                  <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse"
@@ -1841,7 +1841,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseAboutOne" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionNavProfile">
+                                 data-bs-parent="#accordionNavAbout">
                                  <div className="accordion-body py-0">
                                     <ul>
                                        <li><a
@@ -1882,7 +1882,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseResources1-1" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavAbout">
                                  <div className="accordion-body py-0">
                                     <ul>
                                        <li><a href="/faq">FAQ</a></li>
@@ -1905,7 +1905,7 @@ export default function Header() {
                      </div>
                      <div className="tab-pane fade show active" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab"
                         tabIndex="0">
-                        <div className="accordion" id="accordionNavProfile">
+                        <div className="accordion" id="accordionNavServices">
                            <div className="accordion-item">
                               <h2 className="accordion-header">
                                  <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse"
@@ -1916,7 +1916,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="amazonConsultingOne" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavServices">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -1926,8 +1926,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse"
                                                 data-bs-target="#amazonConsultingOne1-4" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne1-4">Amazon Product Management </a>
-                                             <div id="amazonConsultingOne1-4" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne1-4" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/amazon-copywriting">Amazon
@@ -1959,8 +1958,7 @@ export default function Header() {
                                                 data-bs-target="#amazonConsultingOne1-1" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne1-1">Amazon Consulting
                                              </a>
-                                             <div id="amazonConsultingOne1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/seller-reinstatement">Seller
@@ -2009,8 +2007,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse"
                                                 data-bs-target="#amazonConsultingOne1-2" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne1-2">Amazon Sales Boost </a>
-                                             <div id="amazonConsultingOne1-2" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne1-2" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/amazon-marketing-services">Amazon
@@ -2043,8 +2040,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse"
                                                 data-bs-target="#amazonConsultingOne1-3" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne1-3">Amazon Graphics </a>
-                                             <div id="amazonConsultingOne1-3" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne1-3" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/store-creation">Store
                                                       Creation </a>
@@ -2076,8 +2072,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse"
                                                 data-bs-target="#amazonConsultingOne1-5" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne1-5">Walmart Account Management Services</a>
-                                             <div id="amazonConsultingOne1-5" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne1-5" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/walmart-advertisement">Walmart Advertising</a>
                                                    </li>
@@ -2108,7 +2103,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseTwo2-2" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavServices">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -2118,8 +2113,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse"
                                                 data-bs-target="#amazonConsultingOne2-1" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne2-1">Product Data Management</a>
-                                             <div id="amazonConsultingOne2-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne2-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/shopify-product-upload-services">Shopify</a></li>
                                                    <li><a href="/magento-product-upload-services">Magento</a></li>
@@ -2140,8 +2134,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse"
                                                 data-bs-target="#amazonConsultingOne2-2" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne2-2">Marketplaces Management Services</a>
-                                             <div id="amazonConsultingOne2-2" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne2-2" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/amazon-seller-central-management">Amazon Seller Central Management</a></li>
                                                    <li><a href="/amazon-vendor-central-management">Amazon Vendor Central Management</a></li>
@@ -2174,8 +2167,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse"
                                                 data-bs-target="#amazonConsultingOne2-35" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne2-35">Ecommerce Accounting & Bookkeeping Services</a>
-                                             <div id="amazonConsultingOne2-35" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne2-35" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/ecommerce-accounting-bookkeeping-services">Ecommerce Accounting & Bookkeeping Services</a></li>
                                                 </ul>
@@ -2189,8 +2181,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse"
                                                 data-bs-target="#amazonConsultingOne2-36" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne2-36">Ecommerce Customer Support</a>
-                                             <div id="amazonConsultingOne2-36" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne2-36" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/ecommerce-customer-support">Ecommerce Customer Support</a></li>
                                                 </ul>
@@ -2204,8 +2195,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse"
                                                 data-bs-target="#amazonConsultingOne2-3" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne2-3">Ecommerce Development</a>
-                                             <div id="amazonConsultingOne2-3" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne2-3" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/magento-development-company">Magento</a></li>
                                                    <li><a href="/shopify-development-company">Shopify</a></li>
@@ -2227,8 +2217,7 @@ export default function Header() {
                                                 data-bs-target="#amazonConsultingOne2-4" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne2-4">Ecommerce Marketing
                                              </a>
-                                             <div id="amazonConsultingOne2-4" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne2-4" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/ecommerce-seo-services">Ecommerce SEO</a></li>
                                                    <li><a href="/ecommerce-social-media-marketing">Ecommerce Social Media</a></li>
@@ -2245,8 +2234,7 @@ export default function Header() {
                                                 data-bs-target="#amazonConsultingOne2-5" aria-expanded="false"
                                                 aria-controls="amazonConsultingOne2-5">Ecommerce Back Office Support
                                              </a>
-                                             <div id="amazonConsultingOne2-5" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="amazonConsultingOne2-5" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/bookkeeping-services">Bookkeeping Services</a></li>
                                                    <li><a href="/accounting-services">Accounts Reconciliation</a></li>
@@ -2273,7 +2261,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseThree3-3" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavServices">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -2283,8 +2271,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#dataManagement1-1"
                                                 aria-expanded="false" aria-controls="dataManagement1-1">Data
                                                 Entry </a>
-                                             <div id="dataManagement1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="dataManagement1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/data-entry-services">Data
@@ -2345,8 +2332,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#dataManagement1-2"
                                                 aria-expanded="false" aria-controls="dataManagement1-2">Business
                                                 Intelligence Services</a>
-                                             <div id="dataManagement1-2" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="dataManagement1-2" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/microsoft-power-bi-consulting-services">Microsoft
@@ -2413,8 +2399,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#dataManagement1-3"
                                                 aria-expanded="false" aria-controls="dataManagement1-3">Data
                                                 Management</a>
-                                             <div id="dataManagement1-3" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="dataManagement1-3" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/data-management-services">Data
@@ -2450,8 +2435,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#dataManagement1-4"
                                                 aria-expanded="false" aria-controls="dataManagement1-4">Data
                                                 Marketing</a>
-                                             <div id="dataManagement1-4" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="dataManagement1-4" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/data-marketing-services">Data
@@ -2488,8 +2472,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#dataManagement1-5"
                                                 aria-expanded="false" aria-controls="dataManagement1-5">Data
                                                 Mining</a>
-                                             <div id="dataManagement1-5" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="dataManagement1-5" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/data-mining-services">Data
@@ -2518,8 +2501,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#dataManagement1-6"
                                                 aria-expanded="false" aria-controls="dataManagement1-6">Data
                                                 Cleansing</a>
-                                             <div id="dataManagement1-6" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="dataManagement1-6" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/data-cleansing-services">Data
@@ -2548,8 +2530,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#dataManagement1-7"
                                                 aria-expanded="false" aria-controls="dataManagement1-7">Data
                                                 Processing</a>
-                                             <div id="dataManagement1-7" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="dataManagement1-7" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/data-processing-services">Data
@@ -2606,8 +2587,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#dataManagement1-8"
                                                 aria-expanded="false"
                                                 aria-controls="dataManagement1-8">Transcription</a>
-                                             <div id="dataManagement1-8" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="dataManagement1-8" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/transcription-services">Transcription</a>
@@ -2637,7 +2617,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseSix6-66" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavServices">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -2647,8 +2627,7 @@ export default function Header() {
                                                 data-bs-target="#digitalMarketing1-1" aria-expanded="false"
                                                 aria-controls="digitalMarketing1-1">Search Engine Optimization
                                                 (SEO)</a>
-                                             <div id="digitalMarketing1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="digitalMarketing1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/seo-services">Search
                                                       Engine Optimization</a>
@@ -2693,8 +2672,7 @@ export default function Header() {
                                                 type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#digitalMarketing1-2" aria-expanded="false"
                                                 aria-controls="digitalMarketing1-2">Pay Per click (PPC)</a>
-                                             <div id="digitalMarketing1-2" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="digitalMarketing1-2" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/ppc-services">Pay
                                                       Per click (PPC)</a>
@@ -2730,8 +2708,7 @@ export default function Header() {
                                                 type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#digitalMarketing1-3" aria-expanded="false"
                                                 aria-controls="digitalMarketing1-3">Social Media</a>
-                                             <div id="digitalMarketing1-3" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="digitalMarketing1-3" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/smo-services">Social
                                                       Media Optimization</a>
@@ -2765,8 +2742,7 @@ export default function Header() {
                                                 type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#digitalMarketing1-4" aria-expanded="false"
                                                 aria-controls="digitalMarketing1-4">Industries</a>
-                                             <div id="digitalMarketing1-4" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="digitalMarketing1-4" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/digital-marketing-for-law-firms">Digital Marketing for Law Firms</a></li>
                                                 </ul>
@@ -2779,8 +2755,7 @@ export default function Header() {
                                                 type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#digitalMarketing1-4" aria-expanded="false"
                                                 aria-controls="digitalMarketing1-4">Locations</a>
-                                             <div id="digitalMarketing1-4" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="digitalMarketing1-4" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/miami-digital-marketing-agency">Miami</a>
@@ -2821,8 +2796,7 @@ export default function Header() {
                                                 aria-expanded="false"
                                                 aria-controls="digitalMarketing1-5">Digital
                                                 Marketing Packages</a>
-                                             <div id="digitalMarketing1-5" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="digitalMarketing1-5" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/influencer-marketing-package">Influencer
@@ -2879,8 +2853,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#digitalMarketing-orm"
                                                 aria-expanded="false"
                                                 aria-controls="digitalMarketing-orm">ORM</a>
-                                             <div id="digitalMarketing-orm" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="digitalMarketing-orm" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/brand-reputation-management">Brand
@@ -2904,8 +2877,7 @@ export default function Header() {
                                                 type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#digitalMarketing1-6" aria-expanded="false"
                                                 aria-controls="digitalMarketing1-6">Content</a>
-                                             <div id="digitalMarketing1-6" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="digitalMarketing1-6" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/guest-posting-services">Guest
@@ -2926,8 +2898,7 @@ export default function Header() {
                                                 data-bs-target="#digitalMarketing1-7" aria-expanded="false"
                                                 aria-controls="digitalMarketing1-7">Email
                                                 Marketing</a>
-                                             <div id="digitalMarketing1-7" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="digitalMarketing1-7" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/email-marketing-design">Email
@@ -2954,7 +2925,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseFour4-4" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavServices">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -2964,8 +2935,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#bpo1-1"
                                                 aria-expanded="false" aria-controls="bpo1-1">Call Center
                                                 Services</a>
-                                             <div id="bpo1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="bpo1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/call-centre-services">Call
@@ -3031,7 +3001,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseFive5-5" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavServices">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -3044,8 +3014,7 @@ export default function Header() {
                                                 aria-controls="financialAccountingServices1-1">Finance And
                                                 Accounting Services</a>
                                              <div id="financialAccountingServices1-1"
-                                                className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                                className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/financial-accounting-services">Finance
@@ -3103,7 +3072,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseSeven7-7" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavServices">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -3113,8 +3082,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#wmdev1-1"
                                                 aria-expanded="false" aria-controls="wmdev1-1">Software
                                                 Development</a>
-                                             <div id="wmdev1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="wmdev1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/software-development">Software
@@ -3154,8 +3122,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#wmdev1-2"
                                                 aria-expanded="false" aria-controls="wmdev1-2">Mobile App
                                                 Development </a>
-                                             <div id="wmdev1-2" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="wmdev1-2" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/mobile-app-development">Mobile
@@ -3191,8 +3158,7 @@ export default function Header() {
                                                 type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#wmdev1-3" aria-expanded="false"
                                                 aria-controls="wmdev1-3">Database Competencies</a>
-                                             <div id="wmdev1-3" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="wmdev1-3" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/oracle-applications">Oracle</a>
@@ -3214,7 +3180,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseFour4-1" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavServices">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -3223,8 +3189,7 @@ export default function Header() {
                                                 type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#dsfaisoftware1-1" aria-expanded="false"
                                                 aria-controls="dsfaisoftware1-1">Data Analytics Services for IOT Devices</a>
-                                             <div id="dsfaisoftware1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="dsfaisoftware1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/ai-powered-video-analytics">AI
                                                       Powered Video Analytics</a>
@@ -3282,7 +3247,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseEight8-8" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavServices">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -3292,8 +3257,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#graphicsServices1-1"
                                                 aria-expanded="false" aria-controls="graphicsServices1-1">Photo
                                                 Editing Services</a>
-                                             <div id="graphicsServices1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="graphicsServices1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/photo-editing-services">Photo
@@ -3326,8 +3290,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#graphicsServices1-2"
                                                 aria-expanded="false" aria-controls="graphicsServices1-2">Image
                                                 Enhancement</a>
-                                             <div id="graphicsServices1-2" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="graphicsServices1-2" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/image-enhancement">Image
@@ -3383,8 +3346,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#graphicsServices1-3"
                                                 aria-expanded="false"
                                                 aria-controls="graphicsServices1-3">Graphic Services</a>
-                                             <div id="graphicsServices1-3" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="graphicsServices1-3" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/graphic-design-services">Graphic
@@ -3409,8 +3371,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#graphicsServices1-7"
                                                 aria-expanded="false"
                                                 aria-controls="graphicsServices1-7">Video Editing</a>
-                                             <div id="graphicsServices1-7" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="graphicsServices1-7" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/3d-furniture-modeling-rendering-services">3D Furniture Modeling</a></li>
@@ -3425,8 +3386,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#graphicsServices1-4"
                                                 aria-expanded="false" aria-controls="graphicsServices1-4">Image
                                                 Clipping</a>
-                                             <div id="graphicsServices1-4" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="graphicsServices1-4" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/image-clipping">Image
                                                       Clipping</a>
@@ -3470,8 +3430,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#graphicsServices1-5"
                                                 aria-expanded="false" aria-controls="graphicsServices1-5">Real
                                                 Estate</a>
-                                             <div id="graphicsServices1-5" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="graphicsServices1-5" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/real-estate-image-processing">Real
@@ -3523,8 +3482,7 @@ export default function Header() {
                                                 type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#graphicsServices1-6" aria-expanded="false"
                                                 aria-controls="graphicsServices1-6">Special Service</a>
-                                             <div id="graphicsServices1-6" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="graphicsServices1-6" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/bulk-image-conversion">Bulk
@@ -3558,7 +3516,7 @@ export default function Header() {
                      </div>
                      <div className="tab-pane fade" id="nav-technologies" role="tabpanel"
                         aria-labelledby="nav-technologies-tab" tabIndex="0">
-                        <div className="accordion" id="accordionNavProfile">
+                        <div className="accordion" id="accordionNavTechnologies">
                            <div className="accordion-item">
                               <h2 className="accordion-header">
                                  <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse"
@@ -3568,7 +3526,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseNine9-9" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavTechnologies">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -3578,8 +3536,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#customWebDev1-1"
                                                 aria-expanded="false" aria-controls="customWebDev1-1">Web
                                                 Development</a>
-                                             <div id="customWebDev1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="customWebDev1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a href="/web-development">Web
                                                       Development</a>
@@ -3617,8 +3574,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#customWebDev1-2"
                                                 aria-expanded="false" aria-controls="customWebDev1-2">Framework
                                                 Development</a>
-                                             <div id="customWebDev1-2" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="customWebDev1-2" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/framework-development-services">Framework
@@ -3645,8 +3601,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#customWebDev1-3"
                                                 aria-expanded="false" aria-controls="customWebDev1-3">Open
                                                 Source Development</a>
-                                             <div id="customWebDev1-3" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="customWebDev1-3" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/open-source-development-services">Open
@@ -3672,8 +3627,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#customWebDev1-4"
                                                 aria-expanded="false" aria-controls="customWebDev1-4">Microsoft
                                                 Technology</a>
-                                             <div id="customWebDev1-4" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="customWebDev1-4" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/microsoft-development-services">Microsoft
@@ -3702,7 +3656,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseTen10-0" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavTechnologies">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -3712,8 +3666,7 @@ export default function Header() {
                                                 data-bs-target="#ecommerceSolution1-1" aria-expanded="false"
                                                 aria-controls="ecommerceSolution1-1">Ecommerce & CMS
                                                 Development</a>
-                                             <div id="ecommerceSolution1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="ecommerceSolution1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/magento-development-company">Magento</a>
@@ -3753,7 +3706,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="mobileApplicationSolution1" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavTechnologies">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -3766,8 +3719,7 @@ export default function Header() {
                                                 aria-controls="mobileApplicationSolution1-1">Cross Platform App
                                                 Development</a>
                                              <div id="mobileApplicationSolution1-1"
-                                                className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                                className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/cross-platform-mobile-app-development">Cross
@@ -3813,8 +3765,7 @@ export default function Header() {
                                                 aria-expanded="false"
                                                 aria-controls="mobileApplicationSolution1-2">Android App</a>
                                              <div id="mobileApplicationSolution1-2"
-                                                className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                                className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/android-application-development-services">Ionic
@@ -3833,8 +3784,7 @@ export default function Header() {
                                                 aria-expanded="false"
                                                 aria-controls="mobileApplicationSolution1-3">IPhone App</a>
                                              <div id="mobileApplicationSolution1-3"
-                                                className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                                className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/iphone-app-development-services">IPhone
@@ -3861,7 +3811,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseTwelve12-2" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavTechnologies">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -3870,8 +3820,7 @@ export default function Header() {
                                                 type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#emerginTech1-1" aria-expanded="false"
                                                 aria-controls="emerginTech1-1">Ecommerce & CMS Development</a>
-                                             <div id="emerginTech1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="emerginTech1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/ai-chatbot-development">AI
@@ -3922,7 +3871,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseThirteen13-3" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavTechnologies">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -3932,8 +3881,7 @@ export default function Header() {
                                                 data-bs-toggle="collapse" data-bs-target="#frontEndD1-1"
                                                 aria-expanded="false" aria-controls="frontEndD1-1">Frontend
                                                 Designing</a>
-                                             <div id="frontEndD1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="frontEndD1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/software-development">Frontend
@@ -3967,7 +3915,7 @@ export default function Header() {
                                  </button>
                               </h2>
                               <div id="collapseFouteen14-4" className="accordion-collapse collapse"
-                                 data-bs-parent="#accordionExample">
+                                 data-bs-parent="#accordionNavTechnologies">
                                  <div className="accordion-body">
                                     <ul>
                                        <li>
@@ -3976,8 +3924,7 @@ export default function Header() {
                                                 type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#webMobileTesting1-1" aria-expanded="false"
                                                 aria-controls="webMobileTesting1-1">Testing Services </a>
-                                             <div id="webMobileTesting1-1" className="accordion-collapse collapse"
-                                                data-bs-parent="#accordionExample">
+                                             <div id="webMobileTesting1-1" className="accordion-collapse collapse">
                                                 <ul>
                                                    <li><a
                                                       href="/automation-testing-services">Automation

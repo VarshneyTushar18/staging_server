@@ -739,7 +739,9 @@ button#nav-home-tab {
   padding-block: 12px;
 }
 
-#accordionNavProfile .accordion__item__megamenu .accordion-button:not(.collapsed) {
+#accordionNavAbout .accordion__item__megamenu .accordion-button:not(.collapsed),
+#accordionNavServices .accordion__item__megamenu .accordion-button:not(.collapsed),
+#accordionNavTechnologies .accordion__item__megamenu .accordion-button:not(.collapsed) {
   background-color: none;
   border-radius: 0px;
   font-weight: 600;
@@ -1590,6 +1592,11 @@ h1 {
 
 .offcanvas .accordion-button a::after {
   display: none !important;
+}
+
+/* Let the accordion header button receive clicks (inner title links use pointer-events: none). */
+.offcanvas .dropdown__services__for__mobile .accordion-header > .accordion-button > a {
+  pointer-events: none;
 }
 
 .offcanvas .logs__client__close__btn {
