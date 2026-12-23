@@ -58,7 +58,7 @@ export default function Home() {
   return (
     <div className="">
       <BannerSection />
-      <BrandSection />
+      <BrandSection variant="homepage" />
       <AboutSection />
       <CeoDesk />
       <FunFact />

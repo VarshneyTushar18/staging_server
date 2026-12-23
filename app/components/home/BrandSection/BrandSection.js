@@ -156,16 +156,18 @@ function BrandSlider() {
 
 export default function BrandSection({ variant = "default" }) {
   const isMenu = variant === "menu";
+  const isHomepage = variant === "homepage";
+
+  let sectionClass = "container pb-0";
+  if (isMenu) sectionClass = Style.menuBrandSection;
+  else if (isHomepage) sectionClass = `${Style.homepageBrandSection} container pb-0`;
 
   return (
-    <section
-      className={
-        isMenu ? Style.menuBrandSection : "container pb-0"
-      }
-      aria-label="Review ratings"
-    >
+    <section className={sectionClass} aria-label="Review ratings">
       <div
-        className={`${Style.BrandBox} ${isMenu ? Style.BrandBoxMenu : ""}`}
+        className={`${Style.BrandBox} ${isMenu ? Style.BrandBoxMenu : ""} ${
+          isHomepage ? Style.BrandBoxHomepage : ""
+        }`}
       >
         {!isMenu && (
           <div

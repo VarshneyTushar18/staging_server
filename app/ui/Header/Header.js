@@ -1787,21 +1787,9 @@ export default function Header() {
                      <div className="nav nav-tabs d-flex flex-wrap justify-content-between mobiletabcontainer" id="nav-tab"
                         role="tablist">
                         <div
-                           className="mobile-ai-consulting-tabs w-100"
+                           className="mobile-ai-consulting-tabs"
                            role="presentation"
                         >
-                           <button
-                              className="nav-link aiservicetab"
-                              id="nav-aiservice-tab"
-                              data-bs-toggle="tab"
-                              data-bs-target="#nav-aiservice"
-                              type="button"
-                              role="tab"
-                              aria-controls="nav-aiservice"
-                              aria-selected="false"
-                           >
-                              Let&apos;s Talk AI
-                           </button>
                            <button
                               className="nav-link aiservicetab"
                               id="nav-business-consulting-tab"
@@ -1813,6 +1801,18 @@ export default function Header() {
                               aria-selected="false"
                            >
                               Business Consulting
+                           </button>
+                           <button
+                              className="nav-link aiservicetab"
+                              id="nav-aiservice-tab"
+                              data-bs-toggle="tab"
+                              data-bs-target="#nav-aiservice"
+                              type="button"
+                              role="tab"
+                              aria-controls="nav-aiservice"
+                              aria-selected="false"
+                           >
+                              Lets Talk AI
                            </button>
                         </div>
                         <button className="nav-link text-secondary" id="nav-home-tab" data-bs-toggle="tab"
@@ -4122,9 +4122,6 @@ export default function Header() {
                   </div>
                   <div className="newsletter__container__mobile">
                      <div className="row d-flex align-items-center justify-content-center mt-2">
-                        <div className="col-12">
-                           <p className="mb-2">Subscribe to our Newsletter today</p>
-                        </div>
                         <form id="subscriber_form">
                            <div className="col-8 pe-2">
                               <div className="email__input__mob">
@@ -4143,10 +4140,12 @@ export default function Header() {
                   <div className="mobile-menu-brand-bottom">
                      <BrandSection variant="menu" />
                   </div>
+                  <div className="mobile-menu-contact-cta mobile-menu-scam-cta">
+                     <a href="/scam-alert" className="button-red scam-btn mobile-menu-contact-us-btn" type="submit">
+                        Scam Alert
+                     </a>
+                  </div>
                </div>
-               <a href="/scam-alert" className="button-red scam-btn" type="submit">
-                  Scam Alert
-               </a>
             </div>
 
          </header>

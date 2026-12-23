@@ -1,3 +1,8 @@
+.homepage-hero-carousel .carousel-indicators {
+  bottom: 20px;
+  margin-bottom: 0;
+}
+
 .carouselOverlay {
   position: absolute;
   top: 0;
@@ -8,7 +13,7 @@
 }
 
 .carouselFixed {
-  height: 600px;
+  height: 463px;
 }
 
 .bannerImg {
@@ -89,7 +94,7 @@
   }
 
   .carouselFixed {
-    height: 500px;
+    height: 386px;
   }
 }
 
@@ -107,7 +112,7 @@
   }
 
   .carouselFixed {
-    height: 450px;
+    height: 348px;
   }
 
   .carouselFixed img {
@@ -135,7 +140,12 @@
   }
 
   .carouselFixed {
-    height: 400px;
+    height: auto;
+    aspect-ratio: 5 / 4;
+  }
+
+  .carouselFixed .carousel-item {
+    min-height: 100%;
   }
 
   .carouselFixed img {
@@ -156,10 +166,6 @@
 
   .carouselContent {
     width: 100%;
-  }
-
-  .carouselFixed {
-    height: 350px;
   }
 
   .carouselOverlay {
@@ -187,16 +193,6 @@
   .carouselArrowCircle {
     width: 30px;
     height: 30px;
-  }
-
-  .carouselFixed {
-    height: 300px;
-  }
-
-  .carouselFixed img {
-    height: 100%;
-    object-fit: cover;
-    object-position: right;
   }
 
   .carousel-control-prev,

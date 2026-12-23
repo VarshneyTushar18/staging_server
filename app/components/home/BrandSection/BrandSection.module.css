@@ -7,6 +7,71 @@
     border: 1px solid rgba(0, 0, 0, 0.1);
 }
 
+/* Homepage desktop — floating reviews strip over hero */
+.homepageBrandSection {
+    position: relative;
+    z-index: 8;
+}
+
+.BrandBoxHomepage {
+    background: #ffffff;
+    border: 1px solid #e8ecf1;
+    border-radius: 16px;
+    box-shadow:
+        0 16px 40px rgba(15, 23, 42, 0.1),
+        0 4px 12px rgba(15, 23, 42, 0.05);
+    padding: 18px 20px;
+    margin-inline: auto !important;
+}
+
+.BrandBoxHomepage .desktopBrandRow {
+    gap: 0;
+}
+
+.BrandBoxHomepage .brandItem {
+    position: relative;
+    padding: 4px 12px;
+}
+
+.BrandBoxHomepage .desktopBrandRow .brandItem:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 18%;
+    height: 64%;
+    width: 1px;
+    background: linear-gradient(
+        180deg,
+        transparent,
+        rgba(35, 66, 104, 0.16) 20%,
+        rgba(35, 66, 104, 0.16) 80%,
+        transparent
+    );
+}
+
+@media (min-width: 992px) {
+    .homepageBrandSection {
+        margin-top: -56px;
+        margin-bottom: 8px;
+    }
+
+    .BrandBoxHomepage {
+        max-width: min(1140px, calc(100% - 32px));
+        padding: 22px 28px;
+    }
+
+    .BrandBoxHomepage .imgContainer {
+        width: 82%;
+        max-width: 120px;
+        margin-bottom: 6px !important;
+    }
+
+    .BrandBoxHomepage .reviewCounter p {
+        color: #475569;
+        font-weight: 500;
+    }
+}
+
 .desktopBrandRow {
     gap: 8px;
     flex-wrap: nowrap;
